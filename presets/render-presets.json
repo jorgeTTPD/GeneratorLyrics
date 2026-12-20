@@ -1,0 +1,29 @@
+{
+  "draft": {
+    "description": "Local preview (fast iteration)",
+    "scale": "960:-2",
+    "fps": 30,
+    "crf": 28,
+    "videoPreset": "veryfast",
+    "audioBitrate": "128k",
+    "pixelFormat": "yuv420p"
+  },
+  "high": {
+    "description": "CI final render (high quality)",
+    "scale": "1920:-2",
+    "fps": 30,
+    "crf": 18,
+    "videoPreset": "slow",
+    "audioBitrate": "192k",
+    "pixelFormat": "yuv420p"
+  },
+  "master": {
+    "description": "CI archival/master",
+    "scale": "1920:-2",
+    "fps": 60,
+    "crf": 16,
+    "videoPreset": "slow",
+    "audioBitrate": "320k",
+    "pixelFormat": "yuv420p"
+  }
+}

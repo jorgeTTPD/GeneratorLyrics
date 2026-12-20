@@ -1,0 +1,100 @@
+name: Render Lyric Video (High Quality)
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project folder under projects/ (e.g. demo)"
+        required: true
+        default: "demo"
+      theme:
+        description: "Theme JSON path (e.g. themes/minimal-karaoke.json)"
+        required: true
+        default: "themes/minimal-karaoke.json"
+      preset:
+        description: "Render preset"
+        required: true
+        default: "high"
+        type: choice
+        options:
+          - high
+          - master
+      align:
+        description: "Run forced alignment if timing.json is missing"
+        required: false
+        default: false
+        type: boolean
+
+jobs:
+  render:
+    name: Render (${{ inputs.project }} / ${{ inputs.preset }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Setup Python (for alignment)
+        if: ${{ inputs.align }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install system deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Install project deps
+        run: |
+          if [ -f package.json ]; then npm ci; fi
+          if [ "${{ inputs.align }}" = "true" ] && [ -f requirements-align.txt ]; then pip install -r requirements-align.txt; fi
+
+      - name: Validate inputs
+        run: |
+          test -f "projects/${{ inputs.project }}/timing.json" || test "${{ inputs.align }}" = "true" || \
+            (echo "::error::Missing projects/${{ inputs.project }}/timing.json (enable align or commit timing.json)"; exit 1)
+          test -f "${{ inputs.theme }}" || (echo "::error::Missing theme: ${{ inputs.theme }}"; exit 1)
+
+      - name: Align lyrics (optional)
+        if: ${{ inputs.align }}
+        run: |
+          node src/cli/index.mjs align \
+            --audio "projects/${{ inputs.project }}/audio.mp3" \
+            --lyrics "projects/${{ inputs.project }}/lyrics.txt" \
+            --out "projects/${{ inputs.project }}/timing.json"
+
+      - name: Render (high quality)
+        run: |
+          mkdir -p "projects/${{ inputs.project }}/out"
+          node src/cli/index.mjs render \
+            --timing "projects/${{ inputs.project }}/timing.json" \
+            --audio "projects/${{ inputs.project }}/audio.mp3" \
+            --theme "${{ inputs.theme }}" \
+            --preset "${{ inputs.preset }}" \
+            --out "projects/${{ inputs.project }}/out/${{ inputs.project }}-${{ inputs.preset }}.mp4"
+
+      - name: Export sidecars
+        run: |
+          node src/cli/index.mjs export \
+            --timing "projects/${{ inputs.project }}/timing.json" \
+            --formats lrc,srt \
+            --out "projects/${{ inputs.project }}/out/" || echo "export step skipped (CLI not implemented yet)"
+
+      - name: Upload video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: lyric-video-${{ inputs.project }}-${{ inputs.preset }}
+          path: |
+            projects/${{ inputs.project }}/out/*.mp4
+            projects/${{ inputs.project }}/out/*.lrc
+            projects/${{ inputs.project }}/out/*.srt
+            projects/${{ inputs.project }}/timing.json
+          if-no-files-found: warn
+          retention-days: 30

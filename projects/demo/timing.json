@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "meta": {
+    "title": "Demo Song",
+    "artist": "Demo Artist",
+    "audio": "projects/demo/audio.mp3",
+    "duration": 20.0,
+    "language": "es",
+    "fps": 30,
+    "offset_ms": 0
+  },
+  "source": {
+    "lyrics_file": "projects/demo/lyrics.txt",
+    "aligner": { "name": "manual", "model": "none", "version": "0" }
+  },
+  "sections": [
+    {
+      "id": "verse1",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "id": "l1",
+          "text": "Esta noche vuelvo a empezar",
+          "start": 1.0,
+          "end": 4.2,
+          "confidence": 1.0,
+          "words": [
+            { "t": "Esta", "start": 1.0, "end": 1.35, "confidence": 1.0 },
+            { "t": "noche", "start": 1.35, "end": 1.9, "confidence": 1.0 },
+            { "t": "vuelvo", "start": 1.9, "end": 2.4, "confidence": 1.0 },
+            { "t": "a", "start": 2.4, "end": 2.6, "confidence": 1.0 },
+            { "t": "empezar", "start": 2.6, "end": 4.2, "confidence": 1.0 }
+          ]
+        },
+        {
+          "id": "l2",
+          "text": "sin mirar atrás",
+          "start": 4.8,
+          "end": 7.0,
+          "confidence": 1.0,
+          "words": [
+            { "t": "sin", "start": 4.8, "end": 5.2, "confidence": 1.0 },
+            { "t": "mirar", "start": 5.2, "end": 5.8, "confidence": 1.0 },
+            { "t": "atrás", "start": 5.8, "end": 7.0, "confidence": 1.0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "id": "l3",
+          "text": "Somos fuego en la oscuridad",
+          "start": 8.0,
+          "end": 12.0,
+          "confidence": 1.0,
+          "words": [
+            { "t": "Somos", "start": 8.0, "end": 8.5, "confidence": 1.0 },
+            { "t": "fuego", "start": 8.5, "end": 9.1, "confidence": 1.0 },
+            { "t": "en", "start": 9.1, "end": 9.3, "confidence": 1.0 },
+            { "t": "la", "start": 9.3, "end": 9.6, "confidence": 1.0 },
+            { "t": "oscuridad", "start": 9.6, "end": 12.0, "confidence": 1.0 }
+          ]
+        }
+      ]
+    }
+  ]
+}

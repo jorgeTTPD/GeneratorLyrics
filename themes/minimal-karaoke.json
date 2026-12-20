@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "name": "minimal-karaoke",
+  "canvas": { "width": 1920, "height": 1080, "fps": 30, "bg": "#0b0b10" },
+  "safeArea": { "x": 120, "y": 120, "w": 1680, "h": 840 },
+  "fonts": {
+    "primary": { "family": "Inter", "weight": 700, "fallback": ["Noto Sans"] }
+  },
+  "widgets": [
+    {
+      "id": "bg",
+      "type": "background",
+      "z": 0,
+      "props": { "kind": "gradient", "colors": ["#0b0b10", "#1a1030"], "angle": 180 }
+    },
+    {
+      "id": "activeLine",
+      "type": "lyric-active",
+      "z": 10,
+      "props": {
+        "source": "currentLine",
+        "align": "center",
+        "position": { "anchor": "bottom-center", "x": 960, "y": 860 },
+        "maxWidth": 1500,
+        "fontSize": 72,
+        "color": "#FFFFFF80",
+        "activeColor": "#FFFFFF",
+        "activeEffect": "karaoke-fill",
+        "enter": { "type": "fade-slide-up", "duration": 0.18 },
+        "exit": { "type": "fade", "duration": 0.12 }
+      }
+    },
+    {
+      "id": "context",
+      "type": "lyric-context",
+      "z": 9,
+      "props": {
+        "show": ["previous", "next"],
+        "position": { "anchor": "bottom-center", "x": 960, "y": 860 },
+        "gap": 90,
+        "fontSize": 44,
+        "color": "#FFFFFF40",
+        "enter": { "type": "fade", "duration": 0.15 },
+        "exit": { "type": "fade", "duration": 0.15 }
+      }
+    },
+    {
+      "id": "progress",
+      "type": "progress-bar",
+      "z": 20,
+      "props": { "position": "bottom", "height": 4, "color": "#FFFFFF", "track": "#FFFFFF20" }
+    }
+  ]
+}

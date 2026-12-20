@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LyricTheme",
+  "type": "object",
+  "required": ["version", "name", "canvas", "widgets"],
+  "properties": {
+    "version": { "type": "integer", "const": 1 },
+    "name": { "type": "string" },
+    "canvas": {
+      "type": "object",
+      "required": ["width", "height", "fps"],
+      "properties": {
+        "width": { "type": "integer" },
+        "height": { "type": "integer" },
+        "fps": { "type": "number" },
+        "bg": { "type": "string" }
+      }
+    },
+    "safeArea": {
+      "type": "object",
+      "properties": {
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "w": { "type": "number" },
+        "h": { "type": "number" }
+      }
+    },
+    "fonts": { "type": "object" },
+    "widgets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "z", "props"],
+        "properties": {
+          "id": { "type": "string" },
+          "type": { "type": "string" },
+          "z": { "type": "number" },
+          "when": { "type": "object" },
+          "props": { "type": "object" }
+        }
+      }
+    }
+  }
+}

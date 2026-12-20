@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LyricTiming",
+  "type": "object",
+  "required": ["version", "meta", "sections"],
+  "properties": {
+    "version": { "type": "integer", "const": 1 },
+    "meta": {
+      "type": "object",
+      "required": ["title", "audio", "duration", "language"],
+      "properties": {
+        "title": { "type": "string" },
+        "artist": { "type": "string" },
+        "audio": { "type": "string", "description": "Path to source audio file" },
+        "duration": { "type": "number", "minimum": 0 },
+        "language": { "type": "string" },
+        "fps": { "type": "number" },
+        "offset_ms": { "type": "number", "default": 0 }
+      }
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "lyrics_file": { "type": "string" },
+        "aligner": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "model": { "type": "string" },
+            "version": { "type": "string" }
+          }
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "lines"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "lines": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "text", "start", "end", "words"],
+              "properties": {
+                "id": { "type": "string" },
+                "text": { "type": "string" },
+                "start": { "type": "number", "minimum": 0 },
+                "end": { "type": "number", "minimum": 0 },
+                "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+                "words": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["t", "start", "end"],
+                    "properties": {
+                      "t": { "type": "string" },
+                      "start": { "type": "number", "minimum": 0 },
+                      "end": { "type": "number", "minimum": 0 },
+                      "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
