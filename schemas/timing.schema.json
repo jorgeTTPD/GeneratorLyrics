@@ -11,6 +11,8 @@
       "properties": {
         "title": { "type": "string" },
         "artist": { "type": "string" },
+        "album": { "type": "string" },
+        "cover": { "type": "string", "description": "Path to cover art image" },
         "audio": { "type": "string", "description": "Path to source audio file" },
         "duration": { "type": "number", "minimum": 0 },
         "language": { "type": "string" },
@@ -48,6 +50,7 @@
               "properties": {
                 "id": { "type": "string" },
                 "text": { "type": "string" },
+                "translation": { "type": "string", "description": "Optional translated lyric line (same timing as the original line)" },
                 "start": { "type": "number", "minimum": 0 },
                 "end": { "type": "number", "minimum": 0 },
                 "confidence": { "type": "number", "minimum": 0, "maximum": 1 },

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "name": "spotify-glass",
+  "canvas": { "width": 1080, "height": 1080, "fps": 30, "bg": "#0a0a0c" },
+  "safeArea": { "x": 56, "y": 56, "w": 968, "h": 920 },
+  "fonts": {
+    "primary": { "family": "Inter", "weight": 800, "fallback": ["Noto Sans"] },
+    "secondary": { "family": "Inter", "weight": 500, "fallback": ["Noto Sans"] }
+  },
+  "widgets": [
+    {
+      "id": "bg",
+      "type": "background",
+      "z": 0,
+      "props": {
+        "kind": "reactive-glow",
+        "color": "#0a0a0c",
+        "glows": [
+          { "x": -60, "y": 120, "size": 520, "color": "#7c4dff", "opacity": 0.35 },
+          { "x": 760, "y": 380, "size": 420, "color": "#00d4ff", "opacity": 0.22 },
+          { "x": 320, "y": 700, "size": 500, "color": "#ff4da6", "opacity": 0.18 }
+        ],
+        "reactive": { "source": "analysis.energy", "property": "glowOpacity", "min": 0.6, "max": 1.0 }
+      }
+    },
+    {
+      "id": "meta",
+      "type": "cover-meta",
+      "z": 10,
+      "props": {
+        "position": { "x": 56, "y": 96 },
+        "cover": { "size": 300, "radius": 18, "shadow": true },
+        "title": { "fontSize": 34, "color": "#FFFFFF", "source": "meta.title" },
+        "artist": { "fontSize": 20, "color": "#FFFFFFB8", "source": "meta.artist" },
+        "album": { "fontSize": 14, "color": "#FFFFFF6B", "source": "meta.album" }
+      }
+    },
+    {
+      "id": "lyrics",
+      "type": "lyric-panel",
+      "z": 10,
+      "props": {
+        "position": { "x": 404, "y": 120, "w": 620, "h": 700 },
+        "glass": {
+          "background": "#FFFFFF12",
+          "border": "#FFFFFF24",
+          "blur": 18,
+          "radius": 28
+        },
+        "active": {
+          "fontSize": 52,
+          "color": "#FFFFFF59",
+          "activeColor": "#FFFFFF",
+          "activeEffect": "karaoke-fill",
+          "align": "left"
+        },
+        "translation": {
+          "enabled": true,
+          "fontSize": 26,
+          "color": "#FFFFFF8C",
+          "style": "italic"
+        },
+        "context": {
+          "show": ["previous", "next"],
+          "fontSize": 30,
+          "color": "#FFFFFF47",
+          "gap": 34
+        },
+        "enter": { "type": "fade-slide-up", "duration": 0.18 },
+        "exit": { "type": "fade", "duration": 0.12 }
+      }
+    },
+    {
+      "id": "spectrum",
+      "type": "audio-spectrum",
+      "z": 20,
+      "props": {
+        "position": { "x": 56, "y": 900, "w": 968, "h": 86 },
+        "bars": 48,
+        "gap": 5,
+        "radius": 6,
+        "color": { "from": "#c7a6ff", "to": "#3dd6ff" },
+        "source": "analysis.bands",
+        "reactive": { "smoothing": 0.75, "minHeight": 4 }
+      }
+    },
+    {
+      "id": "progress",
+      "type": "progress-bar",
+      "z": 20,
+      "props": { "position": "bottom", "height": 4, "color": "#7c4dff", "track": "#FFFFFF1F" }
+    }
+  ]
+}

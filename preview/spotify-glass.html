@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080,height=1080" />
+  <title>spotify-glass preview</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1080px; height: 1080px; overflow: hidden; background: #000; }
+    body { font-family: Inter, "Noto Sans", system-ui, -apple-system, sans-serif; color: #fff; }
+    .frame { position: relative; width: 1080px; height: 1080px; background: #0a0a0c; overflow: hidden; }
+    .glow { position: absolute; border-radius: 50%; filter: blur(80px); pointer-events: none; }
+    .glow.a { width: 520px; height: 520px; left: -60px; top: 120px; background: #7c4dff; opacity: 0.35; }
+    .glow.b { width: 420px; height: 420px; right: -40px; top: 380px; background: #00d4ff; opacity: 0.22; }
+    .glow.c { width: 500px; height: 500px; left: 260px; bottom: 60px; background: #ff4da6; opacity: 0.18; }
+    .content { position: relative; z-index: 2; display: grid; grid-template-columns: 360px 1fr; grid-template-rows: 1fr auto; gap: 28px; height: 100%; padding: 56px 56px 0 56px; }
+    .meta { display: flex; flex-direction: column; justify-content: flex-start; padding-top: 40px; gap: 26px; }
+    .cover { width: 300px; height: 300px; border-radius: 18px; background: linear-gradient(135deg, #3a1c71 0%, #d76d77 50%, #ffaf7b 100%); box-shadow: 0 18px 50px rgba(0,0,0,0.55); display: flex; align-items: flex-end; justify-content: flex-start; padding: 22px; position: relative; overflow: hidden; }
+    .cover::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.25), transparent 55%); }
+    .cover-label { position: relative; z-index: 1; font-size: 14px; font-weight: 700; letter-spacing: 2px; opacity: 0.9; }
+    .track-info { padding-left: 4px; }
+    .track-title { font-size: 34px; font-weight: 800; line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 10px; }
+    .track-artist { font-size: 20px; font-weight: 500; color: rgba(255,255,255,0.72); margin-bottom: 6px; }
+    .track-album { font-size: 14px; font-weight: 500; color: rgba(255,255,255,0.42); letter-spacing: 0.5px; text-transform: uppercase; }
+    .badge { display: inline-flex; align-items: center; gap: 8px; margin-top: 28px; padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.08); font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.7); width: fit-content; }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: #1ed760; box-shadow: 0 0 10px #1ed760; }
+    .lyrics-wrap { display: flex; align-items: center; justify-content: center; padding: 10px 0 10px 10px; }
+    .glass { width: 100%; min-height: 620px; padding: 52px 48px; border-radius: 28px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 20px 70px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.18); backdrop-filter: blur(18px) saturate(120%); -webkit-backdrop-filter: blur(18px) saturate(120%); display: flex; flex-direction: column; justify-content: center; gap: 34px; }
+    .line.prev, .line.next { font-size: 30px; font-weight: 700; color: rgba(255,255,255,0.28); line-height: 1.25; }
+    .line.active .original { font-size: 52px; font-weight: 800; line-height: 1.18; letter-spacing: -0.5px; margin-bottom: 14px; }
+    .line.active .original .done { color: #ffffff; }
+    .line.active .original .todo { color: rgba(255,255,255,0.35); }
+    .line.active .translation { font-size: 26px; font-weight: 500; color: rgba(255,255,255,0.55); line-height: 1.35; font-style: italic; }
+    .line.next { margin-top: 10px; }
+    .bottom { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 14px; padding-bottom: 0; }
+    .spectrum { height: 86px; display: flex; align-items: flex-end; gap: 5px; padding: 0 4px; opacity: 0.95; }
+    .bar { flex: 1; min-width: 6px; border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #c7a6ff 0%, #7c4dff 45%, #3dd6ff 100%); box-shadow: 0 0 14px rgba(124,77,255,0.35); }
+    .progress-track { width: 100%; height: 4px; background: rgba(255,255,255,0.12); border-radius: 999px; overflow: hidden; }
+    .progress-fill { width: 38%; height: 100%; background: linear-gradient(90deg, #7c4dff, #3dd6ff); border-radius: 999px; }
+    .time { display: flex; justify-content: space-between; font-size: 12px; color: rgba(255,255,255,0.4); font-variant-numeric: tabular-nums; padding-bottom: 18px; margin-top: -6px; }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <div class="glow a"></div>
+    <div class="glow b"></div>
+    <div class="glow c"></div>
+    <div class="content">
+      <div class="meta">
+        <div class="cover"><div class="cover-label">COVER</div></div>
+        <div class="track-info">
+          <div class="track-title">Noche de Fuego</div>
+          <div class="track-artist">Demo Artist</div>
+          <div class="track-album">Single • 2026</div>
+          <div class="badge"><span class="dot"></span>LYRIC VIDEO</div>
+        </div>
+      </div>
+      <div class="lyrics-wrap">
+        <div class="glass">
+          <div class="line prev">sin mirar atrás</div>
+          <div class="line active">
+            <div class="original"><span class="done">Somos fuego</span> <span class="todo">en la oscuridad</span></div>
+            <div class="translation">We are fire in the dark</div>
+          </div>
+          <div class="line next">y nadie nos va a apagar</div>
+        </div>
+      </div>
+      <div class="bottom">
+        <div class="spectrum" id="spectrum"></div>
+        <div class="progress-track"><div class="progress-fill"></div></div>
+        <div class="time"><span>0:42</span><span>3:14</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const spectrum = document.getElementById('spectrum');
+    const bars = 48;
+    const pattern = [0.18,0.28,0.42,0.58,0.72,0.86,0.95,0.82,0.68,0.55,0.74,0.92,0.78,0.6,0.46,0.34,0.5,0.66,0.84,0.96,0.88,0.7,0.52,0.38,0.3,0.44,0.62,0.8,0.9,0.76,0.58,0.4,0.32,0.48,0.64,0.83,0.93,0.77,0.61,0.45,0.35,0.5,0.67,0.79,0.69,0.53,0.36,0.22];
+    for (let i = 0; i < bars; i++) {
+      const b = document.createElement('div');
+      b.className = 'bar';
+      const h = pattern[i % pattern.length];
+      b.style.height = Math.max(8, Math.round(h * 86)) + 'px';
+      b.style.opacity = 0.55 + h * 0.45;
+      spectrum.appendChild(b);
+    }
+  </script>
+</body>
+</html>
