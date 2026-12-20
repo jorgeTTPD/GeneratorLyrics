@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "name": "style-1-stacked",
+  "description": "Fondo negro. Arriba portada + metadata + badge. Centro letras (prev/activa/traducción/next). Abajo spectrum + progreso.",
+  "canvas": { "width": 1080, "height": 1080, "fps": 30, "bg": "#000000" },
+  "fonts": { "primary": { "family": "Inter", "weight": 800, "fallback": ["Noto Sans"] } },
+  "widgets": [
+    { "id": "bg", "type": "background", "z": 0, "props": { "kind": "solid", "color": "#000000" } },
+    { "id": "meta", "type": "cover-meta", "z": 10, "props": {
+      "layout": "row", "position": { "x": 64, "y": 56, "w": 952, "h": 190 },
+      "cover": { "size": 150, "radius": 14 },
+      "title": { "fontSize": 44, "color": "#FFFFFF" },
+      "artist": { "fontSize": 22, "color": "#FFFFFFB8" },
+      "album": { "fontSize": 15, "color": "#FFFFFF6B" },
+      "badge": { "text": "LYRIC VIDEO", "position": "right" }
+    }},
+    { "id": "lyrics", "type": "lyric-panel", "z": 10, "props": {
+      "layout": "centered",
+      "position": { "x": 64, "y": 260, "w": 952, "h": 620 },
+      "active": { "fontSize": 58, "color": "#FFFFFF52", "activeColor": "#FFFFFF", "activeEffect": "karaoke-fill", "align": "center" },
+      "translation": { "enabled": true, "fontSize": 28, "color": "#FFFFFF94", "style": "italic" },
+      "context": { "show": ["previous", "next"], "fontSize": 34, "color": "#FFFFFF47", "gap": 26 },
+      "enter": { "type": "fade-slide-up", "duration": 0.18 },
+      "exit": { "type": "fade", "duration": 0.12 }
+    }},
+    { "id": "spectrum", "type": "audio-spectrum", "z": 20, "props": {
+      "position": { "x": 64, "y": 900, "w": 952, "h": 72 }, "bars": 48, "gap": 5, "radius": 6,
+      "color": { "from": "#c7a6ff", "to": "#3dd6ff" }, "source": "analysis.bands"
+    }},
+    { "id": "progress", "type": "progress-bar", "z": 20, "props": {
+      "position": "bottom", "height": 4, "color": "#7c4dff", "track": "#FFFFFF24", "showTimes": true
+    }}
+  ]
+}

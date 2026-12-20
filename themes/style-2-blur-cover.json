@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "name": "style-2-blur-cover",
+  "description": "Fondo: portada con blur oscuro. Letras centradas. Abajo cover+titulo+artista, spectrum y progreso con tiempos.",
+  "canvas": { "width": 1080, "height": 1080, "fps": 30, "bg": "#000000" },
+  "fonts": { "primary": { "family": "Inter", "weight": 800, "fallback": ["Noto Sans"] } },
+  "widgets": [
+    { "id": "bg", "type": "background", "z": 0, "props": { "kind": "blurred-cover", "source": "meta.cover", "blur": 28, "darken": 0.45, "scale": 1.1 } },
+    { "id": "lyrics", "type": "lyric-panel", "z": 10, "props": {
+      "layout": "centered",
+      "position": { "x": 72, "y": 120, "w": 936, "h": 700 },
+      "active": { "fontSize": 62, "color": "#FFFFFF52", "activeColor": "#FFFFFF", "activeEffect": "karaoke-fill", "align": "center" },
+      "translation": { "enabled": true, "fontSize": 30, "color": "#FFFFFFB8", "style": "italic" },
+      "context": { "show": ["previous", "next"], "fontSize": 36, "color": "#FFFFFF4D", "gap": 28 },
+      "enter": { "type": "fade-slide-up", "duration": 0.18 },
+      "exit": { "type": "fade", "duration": 0.12 }
+    }},
+    { "id": "meta", "type": "cover-meta", "z": 10, "props": {
+      "layout": "inline",
+      "position": { "x": 72, "y": 830, "w": 936, "h": 64 },
+      "cover": { "size": 64, "radius": 10 },
+      "title": { "fontSize": 22, "color": "#FFFFFF" },
+      "artist": { "fontSize": 22, "color": "#FFFFFFA6" },
+      "showAlbum": false
+    }},
+    { "id": "spectrum", "type": "audio-spectrum", "z": 20, "props": {
+      "position": { "x": 72, "y": 910, "w": 936, "h": 72 }, "bars": 48, "gap": 5, "radius": 6,
+      "color": { "from": "#c7a6ff", "to": "#3dd6ff" }, "source": "analysis.bands"
+    }},
+    { "id": "progress", "type": "progress-bar", "z": 20, "props": {
+      "position": { "x": 72, "y": 1000, "w": 936 }, "height": 4, "color": "#7c4dff", "track": "#FFFFFF24", "showTimes": true
+    }}
+  ]
+}
