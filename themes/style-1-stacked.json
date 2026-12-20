@@ -131,8 +131,9 @@
         "gap": 5,
         "radius": 999,
         "color": {
-          "from": "accent.primary",
-          "to": "accent.secondary"
+          "solid": "accent.primary",
+          "monochrome": true,
+          "edgeFade": true
         },
         "source": "analysis.bands",
         "placement": "below-header"
@@ -149,15 +150,13 @@
           "w": 972
         },
         "height": 3,
-        "color": {
-          "from": "accent.primary",
-          "to": "accent.secondary"
-        },
-        "track": "#FFFFFF29",
+        "color": "accent.primary",
+        "track": "#FFFFFF2E",
         "showTimes": true,
         "showClipRange": true,
         "clipStart": "meta.clipStart",
-        "clipEnd": "meta.clipEnd"
+        "clipEnd": "meta.clipEnd",
+        "headGlow": false
       }
     }
   ],
@@ -165,5 +164,11 @@
     "overflow hidden 1:1",
     "spectrum fino bajo header",
     "timeline muestra rango real del clip"
-  ]
+  ],
+  "accent": {
+    "primary": "#8D899B",
+    "mode": "solid",
+    "saturation": "low",
+    "notes": "sin gradiente RGB/neón; un solo color sobrio"
+  }
 }
