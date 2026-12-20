@@ -2,50 +2,168 @@
   "version": 1,
   "name": "style-1-stacked",
   "description": "Header glassmorphism (cover+titulo+artista+album+badge), fondo portada con blur/oscurecimiento/vineta, 3 lineas (prev/activa/next) con micro-enfasis, footer spectrum+progreso+tiempos. Dos variantes por idioma: official (original) y translated (es).",
-  "canvas": { "width": 1080, "height": 1080, "fps": 30, "bg": "#000000" },
-  "modes": {
-    "official": { "languageMode": "original", "badge": "OFFICIAL" },
-    "translated": { "languageMode": "translated", "badge": "ES • LYRIC" }
+  "canvas": {
+    "width": 1080,
+    "height": 1080,
+    "fps": 30,
+    "bg": "#000000"
   },
-  "fonts": { "primary": { "family": "Inter", "weight": 800, "fallback": ["Noto Sans"] } },
+  "modes": {
+    "official": {
+      "languageMode": "original",
+      "badge": "OFFICIAL"
+    },
+    "translated": {
+      "languageMode": "translated",
+      "badge": "ES • LYRIC"
+    }
+  },
+  "fonts": {
+    "primary": {
+      "family": "Inter",
+      "weight": 800,
+      "fallback": [
+        "Noto Sans"
+      ]
+    }
+  },
   "widgets": [
-    { "id": "bg", "type": "background", "z": 0, "props": {
-      "kind": "blurred-cover",
-      "source": "meta.cover",
-      "blur": 26,
-      "darken": 0.42,
-      "overlay": "radial+vertical",
-      "vignette": true
-    }},
-    { "id": "header", "type": "header-bar", "z": 10, "props": {
-      "glass": true,
-      "position": { "x": 48, "y": 40, "w": 984, "h": 126 },
-      "cover": { "size": 86, "radius": 14 },
-      "title": { "fontSize": 30, "color": "#FFFFFF" },
-      "artist": { "fontSize": 18, "color": "#FFFFFFC7" },
-      "album": { "fontSize": 13, "color": "#FFFFFF7A" },
-      "badge": { "source": "mode.badge", "style": "pill" }
-    }},
-    { "id": "lyrics", "type": "lyric-lines", "z": 10, "props": {
-      "layout": "centered-fixed-y",
-      "linesShown": 3,
-      "sourceText": "mode.languageMode",
-      "active": { "fontSize": 60, "color": "#FFFFFF4D", "activeColor": "#FFFFFF", "activeEffect": "karaoke-fill", "shadow": true },
-      "context": { "previous": { "fontSize": 34, "color": "#FFFFFF4D" }, "next": { "fontSize": 34, "color": "#FFFFFF4D" } },
-      "enter": { "type": "fade-scale", "fromScale": 0.96, "toScale": 1.0, "duration": 0.18 },
-      "exit": { "type": "fade", "duration": 0.12 },
-      "translation": { "enabled": false }
-    }},
-    { "id": "spectrum", "type": "audio-spectrum", "z": 20, "props": {
-      "position": { "x": 54, "y": 900, "w": 972, "h": 74 },
-      "bars": 48, "gap": 5, "radius": 999,
-      "color": { "from": "accent.primary", "to": "accent.secondary" },
-      "source": "analysis.bands"
-    }},
-    { "id": "progress", "type": "progress-bar", "z": 20, "props": {
-      "position": { "x": 54, "y": 990, "w": 972 }, "height": 3,
-      "color": { "from": "accent.primary", "to": "accent.secondary" },
-      "track": "#FFFFFF29", "showTimes": true
-    }}
+    {
+      "id": "bg",
+      "type": "background",
+      "z": 0,
+      "props": {
+        "kind": "blurred-cover",
+        "source": "meta.cover",
+        "blur": 26,
+        "darken": 0.42,
+        "overlay": "radial+vertical",
+        "vignette": true
+      }
+    },
+    {
+      "id": "header",
+      "type": "header-bar",
+      "z": 10,
+      "props": {
+        "glass": true,
+        "position": {
+          "x": 48,
+          "y": 40,
+          "w": 984,
+          "h": 126
+        },
+        "cover": {
+          "size": 86,
+          "radius": 14
+        },
+        "title": {
+          "fontSize": 30,
+          "color": "#FFFFFF"
+        },
+        "artist": {
+          "fontSize": 18,
+          "color": "#FFFFFFC7"
+        },
+        "album": {
+          "fontSize": 13,
+          "color": "#FFFFFF7A"
+        },
+        "badge": {
+          "source": "mode.badge",
+          "style": "pill"
+        }
+      }
+    },
+    {
+      "id": "lyrics",
+      "type": "lyric-lines",
+      "z": 10,
+      "props": {
+        "layout": "centered-fixed-y",
+        "linesShown": 3,
+        "sourceText": "mode.languageMode",
+        "active": {
+          "fontSize": 60,
+          "color": "#FFFFFF4D",
+          "activeColor": "#FFFFFF",
+          "activeEffect": "karaoke-fill",
+          "shadow": true,
+          "todoColor": "rgba(255,255,255,0.38)"
+        },
+        "context": {
+          "previous": {
+            "fontSize": 34,
+            "color": "rgba(255,255,255,0.48)"
+          },
+          "next": {
+            "fontSize": 34,
+            "color": "rgba(255,255,255,0.48)"
+          }
+        },
+        "enter": {
+          "type": "fade-scale",
+          "fromScale": 0.96,
+          "toScale": 1.0,
+          "duration": 0.18
+        },
+        "exit": {
+          "type": "fade",
+          "duration": 0.12
+        },
+        "translation": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "spectrum",
+      "type": "audio-spectrum",
+      "z": 20,
+      "props": {
+        "position": {
+          "x": 66,
+          "y": 180,
+          "w": 948,
+          "h": 16
+        },
+        "bars": 48,
+        "gap": 5,
+        "radius": 999,
+        "color": {
+          "from": "accent.primary",
+          "to": "accent.secondary"
+        },
+        "source": "analysis.bands",
+        "placement": "below-header"
+      }
+    },
+    {
+      "id": "progress",
+      "type": "progress-bar",
+      "z": 20,
+      "props": {
+        "position": {
+          "x": 54,
+          "y": 990,
+          "w": 972
+        },
+        "height": 3,
+        "color": {
+          "from": "accent.primary",
+          "to": "accent.secondary"
+        },
+        "track": "#FFFFFF29",
+        "showTimes": true,
+        "showClipRange": true,
+        "clipStart": "meta.clipStart",
+        "clipEnd": "meta.clipEnd"
+      }
+    }
+  ],
+  "notes": [
+    "overflow hidden 1:1",
+    "spectrum fino bajo header",
+    "timeline muestra rango real del clip"
   ]
 }
