@@ -8,11 +8,12 @@ on:
         required: true
         default: "the-line"
       resolution:
-        description: "Output square size"
+        description: "Output square size (3840 = 4K 1:1)"
         required: true
-        default: "2160"
+        default: "3840"
         type: choice
         options:
+          - "3840"
           - "2160"
           - "1080"
       crf:
@@ -36,7 +37,7 @@ jobs:
   render:
     name: Render ${{ inputs.project }} (${{ matrix.lang }} / ${{ inputs.resolution }}px)
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:

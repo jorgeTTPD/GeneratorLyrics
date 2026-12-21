@@ -353,8 +353,8 @@ def main():
         "-i",
         str(audio_wav),
         "-filter_complex",
-        f"[1:v]scale={S}:{S}:force_original_aspect_ratio=increase,crop={S}:{S},setsar=1,fps={args.fps}[bg];"
-        f"[0:v]scale={S}:{S},setsar=1[fg];"
+        f"[1:v]fps={args.fps},setsar=1[bg];"
+        "[0:v]setsar=1[fg];"
         "[bg][fg]overlay=0:0:format=auto,format=yuv420p[v]",
         "-map",
         "[v]",
