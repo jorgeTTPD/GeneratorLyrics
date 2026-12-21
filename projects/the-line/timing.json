@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "meta": {
+    "title": "The Line (from the series Arcane League of Legends)",
+    "artist": "Twenty One Pilots",
+    "album": "Arcane League of Legends: Season 2 (Soundtrack)",
+    "cover": "cover.jpg",
+    "audio": "/tmp/opencode/demo2/audio_clip.wav",
+    "duration": 39.0,
+    "language": "en",
+    "fps": 30,
+    "offset_ms": 0,
+    "songDuration": 155.781,
+    "clipStart": 102.0,
+    "clipEnd": 141.0,
+    "source": "source.webm"
+  },
+  "source": {
+    "lyrics_file": "whisper-medium+official",
+    "aligner": {
+      "name": "faster-whisper",
+      "model": "medium",
+      "version": "1.2.1"
+    }
+  },
+  "sections": [
+    {
+      "id": "frag",
+      "label": "1:42–2:21",
+      "lines": [
+        {
+          "id": "l1",
+          "text": "Please don't let them take me",
+          "start": 102.52,
+          "end": 106.74,
+          "confidence": 0.95,
+          "words": [
+            {
+              "t": "Please",
+              "start": 102.52,
+              "end": 103.68
+            },
+            {
+              "t": "don't",
+              "start": 103.68,
+              "end": 104.26
+            },
+            {
+              "t": "let",
+              "start": 104.26,
+              "end": 104.5
+            },
+            {
+              "t": "them",
+              "start": 104.5,
+              "end": 105.08
+            },
+            {
+              "t": "take",
+              "start": 105.08,
+              "end": 106.02
+            },
+            {
+              "t": "me",
+              "start": 106.02,
+              "end": 106.74
+            }
+          ],
+          "translation": "Por favor, no dejes que me lleven"
+        },
+        {
+          "id": "l2",
+          "text": "Sure, there's nothing left to try",
+          "start": 106.74,
+          "end": 109.92,
+          "confidence": 0.95,
+          "words": [
+            {
+              "t": "Sure,",
+              "start": 106.74,
+              "end": 107.06
+            },
+            {
+              "t": "there's",
+              "start": 107.08,
+              "end": 107.78
+            },
+            {
+              "t": "nothing",
+              "start": 107.78,
+              "end": 108.3
+            },
+            {
+              "t": "left",
+              "start": 108.3,
+              "end": 109.12
+            },
+            {
+              "t": "to",
+              "start": 109.12,
+              "end": 109.52
+            },
+            {
+              "t": "try",
+              "start": 109.52,
+              "end": 109.92
+            }
+          ],
+          "translation": "Claro, ya no queda nada que intentar"
+        },
+        {
+          "id": "l3",
+          "text": "I can feel the light shine on my face",
+          "start": 109.92,
+          "end": 116.88,
+          "confidence": 0.95,
+          "words": [
+            {
+              "t": "I",
+              "start": 109.92,
+              "end": 110.4
+            },
+            {
+              "t": "can",
+              "start": 110.4,
+              "end": 111.04
+            },
+            {
+              "t": "feel",
+              "start": 111.04,
+              "end": 111.42
+            },
+            {
+              "t": "the",
+              "start": 111.42,
+              "end": 112.18
+            },
+            {
+              "t": "light",
+              "start": 112.18,
+              "end": 112.66
+            },
+            {
+              "t": "shine",
+              "start": 112.66,
+              "end": 113.52
+            },
+            {
+              "t": "on",
+              "start": 113.52,
+              "end": 114.0
+            },
+            {
+              "t": "my",
+              "start": 114.0,
+              "end": 114.96
+            },
+            {
+              "t": "face",
+              "start": 114.96,
+              "end": 116.88
+            }
+          ],
+          "translation": "Puedo sentir la luz brillar en mi rostro"
+        },
+        {
+          "id": "l4",
+          "text": "Did I disappoint you?",
+          "start": 116.88,
+          "end": 119.68,
+          "confidence": 0.95,
+          "words": [
+            {
+              "t": "Did",
+              "start": 116.88,
+              "end": 117.28
+            },
+            {
+              "t": "I",
+              "start": 117.28,
+              "end": 117.8
+            },
+            {
+              "t": "disappoint",
+              "start": 117.8,
+              "end": 118.74
+            },
+            {
+              "t": "you?",
+              "start": 118.74,
+              "end": 119.68
+            }
+          ],
+          "translation": "¿Te decepcioné?"
+        },
+        {
+          "id": "l5",
+          "text": "Will they still let me over",
+          "start": 120.08,
+          "end": 123.26,
+          "confidence": 0.95,
+          "words": [
+            {
+              "t": "Will",
+              "start": 120.08,
+              "end": 120.32
+            },
+            {
+              "t": "they",
+              "start": 120.32,
+              "end": 120.7
+            },
+            {
+              "t": "still",
+              "start": 120.7,
+              "end": 121.12
+            },
+            {
+              "t": "let",
+              "start": 121.12,
+              "end": 121.58
+            },
+            {
+              "t": "me",
+              "start": 121.58,
+              "end": 122.14
+            },
+            {
+              "t": "over",
+              "start": 122.14,
+              "end": 123.26
+            }
+          ],
+          "translation": "¿Aún me dejarán pasar?"
+        },
+        {
+          "id": "l6",
+          "text": "If I cross the line?",
+          "start": 123.54,
+          "end": 126.62,
+          "confidence": 0.95,
+          "words": [
+            {
+              "t": "If",
+              "start": 123.54,
+              "end": 124.02
+            },
+            {
+              "t": "I",
+              "start": 124.02,
+              "end": 124.52
+            },
+            {
+              "t": "cross",
+              "start": 124.52,
+              "end": 125.16
+            },
+            {
+              "t": "the",
+              "start": 125.16,
+              "end": 125.62
+            },
+            {
+              "t": "line?",
+              "start": 125.62,
+              "end": 126.62
+            }
+          ],
+          "translation": "¿Si cruzo la línea?"
+        },
+        {
+          "id": "l7",
+          "text": "If I cross the line",
+          "start": 129.34,
+          "end": 132.98,
+          "confidence": 0.95,
+          "words": [
+            {
+              "t": "If",
+              "start": 129.34,
+              "end": 130.74
+            },
+            {
+              "t": "I",
+              "start": 130.74,
+              "end": 131.24
+            },
+            {
+              "t": "cross",
+              "start": 131.24,
+              "end": 131.92
+            },
+            {
+              "t": "the",
+              "start": 131.92,
+              "end": 132.28
+            },
+            {
+              "t": "line",
+              "start": 132.28,
+              "end": 132.98
+            }
+          ],
+          "translation": "Si cruzo la línea"
+        },
+        {
+          "id": "l8",
+          "text": "If I cross the line",
+          "start": 136.62,
+          "end": 139.78,
+          "confidence": 0.95,
+          "words": [
+            {
+              "t": "If",
+              "start": 136.62,
+              "end": 137.42
+            },
+            {
+              "t": "I",
+              "start": 137.42,
+              "end": 138.16
+            },
+            {
+              "t": "cross",
+              "start": 138.16,
+              "end": 138.68
+            },
+            {
+              "t": "the",
+              "start": 138.68,
+              "end": 139.08
+            },
+            {
+              "t": "line",
+              "start": 139.08,
+              "end": 139.78
+            }
+          ],
+          "translation": "Si cruzo la línea"
+        }
+      ]
+    }
+  ]
+}

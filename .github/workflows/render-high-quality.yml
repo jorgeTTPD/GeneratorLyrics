@@ -1,100 +1,87 @@
-name: Render Lyric Video (High Quality)
+name: Render Lyric Video (4K)
 
 on:
   workflow_dispatch:
     inputs:
       project:
-        description: "Project folder under projects/ (e.g. demo)"
+        description: "Project folder under projects/"
         required: true
-        default: "demo"
-      theme:
-        description: "Theme JSON path (e.g. themes/minimal-karaoke.json)"
+        default: "the-line"
+      resolution:
+        description: "Output square size"
         required: true
-        default: "themes/minimal-karaoke.json"
-      preset:
-        description: "Render preset"
-        required: true
-        default: "high"
+        default: "2160"
         type: choice
         options:
-          - high
-          - master
-      align:
-        description: "Run forced alignment if timing.json is missing"
-        required: false
-        default: false
-        type: boolean
+          - "2160"
+          - "1080"
+      crf:
+        description: "x264 CRF"
+        required: true
+        default: "18"
+      preset:
+        description: "x264 preset"
+        required: true
+        default: "slow"
+        type: choice
+        options:
+          - slow
+          - medium
+      audio_bitrate:
+        description: "AAC bitrate"
+        required: true
+        default: "192k"
 
 jobs:
   render:
-    name: Render (${{ inputs.project }} / ${{ inputs.preset }})
+    name: Render ${{ inputs.project }} (${{ matrix.lang }} / ${{ inputs.resolution }}px)
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: [en, es]
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-
-      - name: Setup Python (for alignment)
-        if: ${{ inputs.align }}
+      - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Install system deps
+      - name: Install deps
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg
+          pip install websockets
 
-      - name: Install project deps
+      - name: Ensure Chrome
         run: |
-          if [ -f package.json ]; then npm ci; fi
-          if [ "${{ inputs.align }}" = "true" ] && [ -f requirements-align.txt ]; then pip install -r requirements-align.txt; fi
+          if command -v google-chrome >/dev/null 2>&1 || command -v chromium >/dev/null 2>&1 || command -v chromium-browser >/dev/null 2>&1; then
+            echo "Chrome already available"
+          else
+            npx -y @puppeteer/browsers install chrome-headless-shell@stable --path "$HOME/.cache/chrome"
+          fi
 
-      - name: Validate inputs
-        run: |
-          test -f "projects/${{ inputs.project }}/timing.json" || test "${{ inputs.align }}" = "true" || \
-            (echo "::error::Missing projects/${{ inputs.project }}/timing.json (enable align or commit timing.json)"; exit 1)
-          test -f "${{ inputs.theme }}" || (echo "::error::Missing theme: ${{ inputs.theme }}"; exit 1)
-
-      - name: Align lyrics (optional)
-        if: ${{ inputs.align }}
-        run: |
-          node src/cli/index.mjs align \
-            --audio "projects/${{ inputs.project }}/audio.mp3" \
-            --lyrics "projects/${{ inputs.project }}/lyrics.txt" \
-            --out "projects/${{ inputs.project }}/timing.json"
-
-      - name: Render (high quality)
+      - name: Render (${{ matrix.lang }})
         run: |
           mkdir -p "projects/${{ inputs.project }}/out"
-          node src/cli/index.mjs render \
-            --timing "projects/${{ inputs.project }}/timing.json" \
-            --audio "projects/${{ inputs.project }}/audio.mp3" \
-            --theme "${{ inputs.theme }}" \
+          python3 scripts/render_style1.py \
+            --project "projects/${{ inputs.project }}" \
+            --lang "${{ matrix.lang }}" \
+            --size "${{ inputs.resolution }}" \
+            --fps 30 \
+            --crf "${{ inputs.crf }}" \
             --preset "${{ inputs.preset }}" \
-            --out "projects/${{ inputs.project }}/out/${{ inputs.project }}-${{ inputs.preset }}.mp4"
-
-      - name: Export sidecars
-        run: |
-          node src/cli/index.mjs export \
-            --timing "projects/${{ inputs.project }}/timing.json" \
-            --formats lrc,srt \
-            --out "projects/${{ inputs.project }}/out/" || echo "export step skipped (CLI not implemented yet)"
+            --audio-bitrate "${{ inputs.audio_bitrate }}" \
+            --out "projects/${{ inputs.project }}/out/${{ inputs.project }}-${{ matrix.lang }}-${{ inputs.resolution }}.mp4"
 
       - name: Upload video artifact
         uses: actions/upload-artifact@v4
         with:
-          name: lyric-video-${{ inputs.project }}-${{ inputs.preset }}
-          path: |
-            projects/${{ inputs.project }}/out/*.mp4
-            projects/${{ inputs.project }}/out/*.lrc
-            projects/${{ inputs.project }}/out/*.srt
-            projects/${{ inputs.project }}/timing.json
-          if-no-files-found: warn
+          name: lyric-video-${{ inputs.project }}-${{ matrix.lang }}-${{ inputs.resolution }}
+          path: projects/${{ inputs.project }}/out/${{ inputs.project }}-${{ matrix.lang }}-${{ inputs.resolution }}.mp4
+          if-no-files-found: error
           retention-days: 30

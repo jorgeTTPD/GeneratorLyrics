@@ -23,3 +23,7 @@ projects/*/out/
 # Temp
 .tmp/
 .cache/
+
+# project source assets (needed for CI renders)
+!projects/the-line/source.webm
+!projects/the-line/cover.jpg
