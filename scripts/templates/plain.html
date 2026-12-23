@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset='utf-8'/>
+<style>
+__FONT_FACE__
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:__W__px;height:__H__px;overflow:hidden;background:transparent}
+body{font-family:__FONT_FAMILY__,sans-serif;color:#fff}
+.frame{position:relative;width:1080px;height:1296px;overflow:hidden;background:transparent;transform:scale(__SCALE__);transform-origin:top left}
+.lyrics{position:absolute;left:0;right:0;top:160px;height:430px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:__GAP__;padding:0 54px}
+.line{width:100%;max-width:1000px}
+.line.prev,.line.next{font-size:__SIDE_SIZE__;font-weight:__SIDE_WEIGHT__;color:rgba(220,230,255,0.62);line-height:__SIDE_LH__;min-height:1.2em;letter-spacing:0.2px;text-shadow:0 2px 6px rgba(0,6,20,0.8),0 0 18px rgba(0,8,28,0.5)}
+.line.active{min-height:__ACT_MIN_H__;display:flex;align-items:center;justify-content:center}
+.line.active .original{font-size:__ACT_SIZE__;font-weight:__ACT_WEIGHT__;letter-spacing:__ACT_LS__;line-height:__ACT_LH__;text-wrap:balance;text-shadow:0 3px 12px rgba(0,6,20,0.9),0 0 26px rgba(0,8,28,0.6)}
+.word.done{color:#ffffff}
+.word.todo{color:rgba(214,226,255,0.45)}
+</style></head><body>
+<div class="frame">
+  <div class="lyrics">
+    <div class="line prev" id="prevLine"></div>
+    <div class="line active"><div class="original" id="activeLine"></div></div>
+    <div class="line next" id="nextLine"></div>
+  </div>
+</div>
+<script>
+const DATA = __DATA__;
+const timing = DATA.timing; const meta = timing.meta || {};
+const lines = []; (timing.sections||[]).forEach(s=>(s.lines||[]).forEach(l=>lines.push(l)));
+function $(id){return document.getElementById(id)}
+function findLineIndex(t){let idx=-1;for(let i=0;i<lines.length;i++){if(t>=lines[i].start&&t<=lines[i].end){idx=i;break;}} if(idx===-1){for(let i=0;i<lines.length;i++){if(t>=lines[i].start) idx=i;}} if(idx===-1&&lines.length&&t<lines[0].start) idx=0; return idx;}
+window.__setTime=function(t){
+  const idx=findLineIndex(t); const line=idx>=0?lines[idx]:null; const prev=(idx>0)?lines[idx-1]:null; const next=(idx>=0&&idx<lines.length-1)?lines[idx+1]:null;
+  const inWindow=line && t>=(line.start-0.05)&&t<=(line.end+0.5);
+  const activeEl=$('activeLine');
+  if(inWindow){
+    $('prevLine').textContent = prev ? (prev.text||'') : '';
+    $('nextLine').textContent = next ? (next.text||'') : '';
+    activeEl.innerHTML='';
+    const text = line.text || '';
+    const words = line.words && line.words.length ? line.words : text.split(/\s+/).map(w=>({t:w,start:line.start,end:line.end}));
+    words.forEach((w,i)=>{
+      const span=document.createElement('span');
+      let cls='todo';
+      if(t>=w.end) cls='done';
+      else if(t>=w.start){const p=(t-w.start)/Math.max(0.001,(w.end-w.start)); cls=p>0.15?'done':'todo';}
+      span.className='word '+cls; span.textContent=w.t||w.text||'';
+      activeEl.appendChild(span);
+      if(i<words.length-1) activeEl.appendChild(document.createTextNode(' '));
+    });
+  } else {
+    activeEl.innerHTML='';
+    const upcoming=lines.find(l=>l.start>t);
+    $('prevLine').textContent=(line&&t>line.end)?(line.text||''):'';
+    $('nextLine').textContent=upcoming?(upcoming.text||''):'';
+  }
+  return true;
+};
+window.__ready=true;
+</script></body></html>

@@ -27,3 +27,7 @@ projects/*/out/
 # project source assets (needed for CI renders)
 !projects/the-line/source.webm
 !projects/the-line/cover.jpg
+
+# Keep who-i-am CI assets
+!projects/who-i-am/background.mp4
+!projects/who-i-am/audio.flac

@@ -1,0 +1,100 @@
+name: Render Plain Lyric Video (4K)
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project folder under projects/"
+        required: true
+        default: "who-i-am"
+      width:
+        description: "Output width (3780 for who-i-am 5:6)"
+        required: true
+        default: "3780"
+      height:
+        description: "Output height (4536 for who-i-am 5:6)"
+        required: true
+        default: "4536"
+      crf:
+        description: "x264 CRF"
+        required: true
+        default: "17"
+      preset:
+        description: "x264 preset"
+        required: true
+        default: "medium"
+        type: choice
+        options:
+          - medium
+          - slow
+      audio_bitrate:
+        description: "AAC bitrate"
+        required: true
+        default: "256k"
+
+jobs:
+  render:
+    name: Render ${{ inputs.project }} (${{ matrix.lang }} / ${{ inputs.width }}x${{ inputs.height }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: [en, es]
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install websockets
+
+      - name: Ensure Chrome
+        run: |
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo "CHROME=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          elif command -v chromium >/dev/null 2>&1; then
+            echo "CHROME=$(command -v chromium)" >> "$GITHUB_ENV"
+          elif command -v chromium-browser >/dev/null 2>&1; then
+            echo "CHROME=$(command -v chromium-browser)" >> "$GITHUB_ENV"
+          else
+            npx -y @puppeteer/browsers install chrome-headless-shell@stable --path "$HOME/.cache/chrome"
+            CHROME_BIN="$(find "$HOME/.cache/chrome" -name chrome-headless-shell -type f | head -n 1)"
+            echo "CHROME=$CHROME_BIN" >> "$GITHUB_ENV"
+          fi
+          echo "Using CHROME=$CHROME"
+
+      - name: Render (${{ matrix.lang }})
+        run: |
+          mkdir -p "projects/${{ inputs.project }}/out"
+          python3 scripts/render_plain.py \
+            --project "projects/${{ inputs.project }}" \
+            --lang "${{ matrix.lang }}" \
+            --width "${{ inputs.width }}" \
+            --height "${{ inputs.height }}" \
+            --fps 30 \
+            --crf "${{ inputs.crf }}" \
+            --preset "${{ inputs.preset }}" \
+            --audio-bitrate "${{ inputs.audio_bitrate }}" \
+            --out "projects/${{ inputs.project }}/out/${{ inputs.project }}-${{ matrix.lang }}-${{ inputs.width }}x${{ inputs.height }}.mp4"
+
+      - name: Verify output
+        run: |
+          F="projects/${{ inputs.project }}/out/${{ inputs.project }}-${{ matrix.lang }}-${{ inputs.width }}x${{ inputs.height }}.mp4"
+          ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,r_frame_rate -show_entries format=duration,size -of default=nw=1 "$F"
+
+      - name: Upload video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: lyric-video-${{ inputs.project }}-${{ matrix.lang }}-${{ inputs.width }}x${{ inputs.height }}
+          path: projects/${{ inputs.project }}/out/${{ inputs.project }}-${{ matrix.lang }}-${{ inputs.width }}x${{ inputs.height }}.mp4
+          if-no-files-found: error
+          retention-days: 30
