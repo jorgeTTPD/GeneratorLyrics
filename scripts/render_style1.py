@@ -276,7 +276,6 @@ def main():
 
     work = Path(tempfile.mkdtemp(prefix="lyric-render-"))
     print(f"workdir {work}", flush=True)
-    html_path = build_html(project, args.lang, args.size, work)
     frames_dir = work / "frames"
     frames_dir.mkdir()
 
@@ -338,6 +337,7 @@ def main():
             f"scale={S}:{S}:flags=bicubic,"
             "eq=brightness=-0.12:saturation=0.85,vignette=PI/4,setsar=1,format=yuv420p"
         )
+    html_path = build_html(project, args.lang, S, work)
     run(
         [
             "ffmpeg",
