@@ -1,0 +1,559 @@
+{
+  "version": 1,
+  "meta": {
+    "title": "Dreamin",
+    "artist": "The Score, blackbear",
+    "album": "Pressure",
+    "cover": "cover.jpg",
+    "audio": "source.mp4",
+    "duration": 37.0,
+    "language": "en",
+    "fps": 30,
+    "offset_ms": 0,
+    "songDuration": 198.64,
+    "songStart": 95.0,
+    "songEnd": 132.0,
+    "clipStart": 95.0,
+    "clipEnd": 132.0,
+    "source": "source.mp4",
+    "background": "source.mp4",
+    "audioSource": "source.mp4",
+    "fadeIn": 0.0,
+    "fadeOut": 2.0,
+    "font": "Space Grotesk"
+  },
+  "source": {
+    "audio": "source.mp4",
+    "background": "source.mp4",
+    "provider": "lrc+manual",
+    "model": "manual-draft"
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "label": "Chorus",
+      "lines": [
+        {
+          "id": "l1",
+          "text": "I know I've been here before",
+          "translation": "Sé que ya he estado aquí antes",
+          "start": 95.0,
+          "end": 97.99,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "I",
+              "start": 95.0,
+              "end": 95.13
+            },
+            {
+              "t": "know",
+              "start": 95.13,
+              "end": 95.65
+            },
+            {
+              "t": "I've",
+              "start": 95.65,
+              "end": 96.17
+            },
+            {
+              "t": "been",
+              "start": 96.17,
+              "end": 96.69
+            },
+            {
+              "t": "here",
+              "start": 96.69,
+              "end": 97.21
+            },
+            {
+              "t": "before",
+              "start": 97.21,
+              "end": 97.99
+            }
+          ]
+        },
+        {
+          "id": "l2",
+          "text": "But not going down in this storm",
+          "translation": "Pero no me hundiré en esta tormenta",
+          "start": 98.07,
+          "end": 101.37,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "But",
+              "start": 98.07,
+              "end": 98.451
+            },
+            {
+              "t": "not",
+              "start": 98.451,
+              "end": 98.832
+            },
+            {
+              "t": "going",
+              "start": 98.832,
+              "end": 99.466
+            },
+            {
+              "t": "down",
+              "start": 99.466,
+              "end": 99.974
+            },
+            {
+              "t": "in",
+              "start": 99.974,
+              "end": 100.228
+            },
+            {
+              "t": "this",
+              "start": 100.228,
+              "end": 100.735
+            },
+            {
+              "t": "storm",
+              "start": 100.735,
+              "end": 101.37
+            }
+          ]
+        },
+        {
+          "id": "l3",
+          "text": "So long, farewell to my darkest days",
+          "translation": "Adiós, hasta nunca, a mis días más oscuros",
+          "start": 101.45,
+          "end": 104.72,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "So",
+              "start": 101.45,
+              "end": 101.676
+            },
+            {
+              "t": "long,",
+              "start": 101.676,
+              "end": 102.127
+            },
+            {
+              "t": "farewell",
+              "start": 102.127,
+              "end": 103.029
+            },
+            {
+              "t": "to",
+              "start": 103.029,
+              "end": 103.254
+            },
+            {
+              "t": "my",
+              "start": 103.254,
+              "end": 103.48
+            },
+            {
+              "t": "darkest",
+              "start": 103.48,
+              "end": 104.269
+            },
+            {
+              "t": "days",
+              "start": 104.269,
+              "end": 104.72
+            }
+          ]
+        },
+        {
+          "id": "l4",
+          "text": "Listen to me now as I wash away my fears",
+          "translation": "Escúchame ahora mientras lavo mis miedos",
+          "start": 104.8,
+          "end": 109.3,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "Listen",
+              "start": 104.8,
+              "end": 105.671
+            },
+            {
+              "t": "to",
+              "start": 105.671,
+              "end": 105.961
+            },
+            {
+              "t": "me",
+              "start": 105.961,
+              "end": 106.252
+            },
+            {
+              "t": "now",
+              "start": 106.252,
+              "end": 106.687
+            },
+            {
+              "t": "as",
+              "start": 106.687,
+              "end": 106.977
+            },
+            {
+              "t": "I",
+              "start": 106.977,
+              "end": 107.123
+            },
+            {
+              "t": "wash",
+              "start": 107.123,
+              "end": 107.703
+            },
+            {
+              "t": "away",
+              "start": 107.703,
+              "end": 108.284
+            },
+            {
+              "t": "my",
+              "start": 108.284,
+              "end": 108.574
+            },
+            {
+              "t": "fears",
+              "start": 108.574,
+              "end": 109.3
+            }
+          ]
+        },
+        {
+          "id": "l5",
+          "text": "They ain't takin' over",
+          "translation": "No se van a adueñar",
+          "start": 109.43,
+          "end": 110.86,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "They",
+              "start": 109.43,
+              "end": 109.731
+            },
+            {
+              "t": "ain't",
+              "start": 109.731,
+              "end": 110.107
+            },
+            {
+              "t": "takin'",
+              "start": 110.107,
+              "end": 110.559
+            },
+            {
+              "t": "over",
+              "start": 110.559,
+              "end": 110.86
+            }
+          ]
+        },
+        {
+          "id": "l6",
+          "text": "They ain't takin' over",
+          "translation": "No se van a adueñar",
+          "start": 110.94,
+          "end": 112.38,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "They",
+              "start": 110.94,
+              "end": 111.243
+            },
+            {
+              "t": "ain't",
+              "start": 111.243,
+              "end": 111.622
+            },
+            {
+              "t": "takin'",
+              "start": 111.622,
+              "end": 112.077
+            },
+            {
+              "t": "over",
+              "start": 112.077,
+              "end": 112.38
+            }
+          ]
+        },
+        {
+          "id": "l7",
+          "text": "They ain't takin' over me",
+          "translation": "No se van a adueñar de mí",
+          "start": 112.46,
+          "end": 114.81,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "They",
+              "start": 112.46,
+              "end": 112.908
+            },
+            {
+              "t": "ain't",
+              "start": 112.908,
+              "end": 113.467
+            },
+            {
+              "t": "takin'",
+              "start": 113.467,
+              "end": 114.139
+            },
+            {
+              "t": "over",
+              "start": 114.139,
+              "end": 114.586
+            },
+            {
+              "t": "me",
+              "start": 114.586,
+              "end": 114.81
+            }
+          ]
+        },
+        {
+          "id": "l8",
+          "text": "Lock away my demons, demons",
+          "translation": "Encierro a mis demonios, demonios",
+          "start": 114.89,
+          "end": 117.2,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "Lock",
+              "start": 114.89,
+              "end": 115.31
+            },
+            {
+              "t": "away",
+              "start": 115.31,
+              "end": 115.73
+            },
+            {
+              "t": "my",
+              "start": 115.73,
+              "end": 115.94
+            },
+            {
+              "t": "demons,",
+              "start": 115.94,
+              "end": 116.57
+            },
+            {
+              "t": "demons",
+              "start": 116.57,
+              "end": 117.2
+            }
+          ]
+        },
+        {
+          "id": "l9",
+          "text": "Chains off and now I'm dreamin'",
+          "translation": "Sin cadenas, y ahora estoy soñando",
+          "start": 117.28,
+          "end": 118.92,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "Chains",
+              "start": 117.28,
+              "end": 117.658
+            },
+            {
+              "t": "off",
+              "start": 117.658,
+              "end": 117.848
+            },
+            {
+              "t": "and",
+              "start": 117.848,
+              "end": 118.037
+            },
+            {
+              "t": "now",
+              "start": 118.037,
+              "end": 118.226
+            },
+            {
+              "t": "I'm",
+              "start": 118.226,
+              "end": 118.415
+            },
+            {
+              "t": "dreamin'",
+              "start": 118.415,
+              "end": 118.92
+            }
+          ]
+        },
+        {
+          "id": "l10",
+          "text": "Wash away my fears",
+          "translation": "Lavo mis miedos",
+          "start": 119.0,
+          "end": 121.51,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "Wash",
+              "start": 119.0,
+              "end": 119.669
+            },
+            {
+              "t": "away",
+              "start": 119.669,
+              "end": 120.339
+            },
+            {
+              "t": "my",
+              "start": 120.339,
+              "end": 120.673
+            },
+            {
+              "t": "fears",
+              "start": 120.673,
+              "end": 121.51
+            }
+          ]
+        },
+        {
+          "id": "l11",
+          "text": "They ain't takin' over",
+          "translation": "No se van a adueñar",
+          "start": 121.59,
+          "end": 122.98,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "They",
+              "start": 121.59,
+              "end": 121.883
+            },
+            {
+              "t": "ain't",
+              "start": 121.883,
+              "end": 122.248
+            },
+            {
+              "t": "takin'",
+              "start": 122.248,
+              "end": 122.687
+            },
+            {
+              "t": "over",
+              "start": 122.687,
+              "end": 122.98
+            }
+          ]
+        },
+        {
+          "id": "l12",
+          "text": "They ain't takin' over",
+          "translation": "No se van a adueñar",
+          "start": 123.06,
+          "end": 124.26,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "They",
+              "start": 123.06,
+              "end": 123.313
+            },
+            {
+              "t": "ain't",
+              "start": 123.313,
+              "end": 123.628
+            },
+            {
+              "t": "takin'",
+              "start": 123.628,
+              "end": 124.007
+            },
+            {
+              "t": "over",
+              "start": 124.007,
+              "end": 124.26
+            }
+          ]
+        },
+        {
+          "id": "l13",
+          "text": "They ain't takin' over me",
+          "translation": "No se van a adueñar de mí",
+          "start": 124.34,
+          "end": 126.51,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "They",
+              "start": 124.34,
+              "end": 124.753
+            },
+            {
+              "t": "ain't",
+              "start": 124.753,
+              "end": 125.27
+            },
+            {
+              "t": "takin'",
+              "start": 125.27,
+              "end": 125.89
+            },
+            {
+              "t": "over",
+              "start": 125.89,
+              "end": 126.303
+            },
+            {
+              "t": "me",
+              "start": 126.303,
+              "end": 126.51
+            }
+          ]
+        },
+        {
+          "id": "l14",
+          "text": "Lock away my demons, demons",
+          "translation": "Encierro a mis demonios, demonios",
+          "start": 126.59,
+          "end": 129.79,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "Lock",
+              "start": 126.59,
+              "end": 127.172
+            },
+            {
+              "t": "away",
+              "start": 127.172,
+              "end": 127.754
+            },
+            {
+              "t": "my",
+              "start": 127.754,
+              "end": 128.045
+            },
+            {
+              "t": "demons,",
+              "start": 128.045,
+              "end": 128.917
+            },
+            {
+              "t": "demons",
+              "start": 128.917,
+              "end": 129.79
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

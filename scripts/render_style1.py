@@ -266,6 +266,8 @@ def main():
     meta = timing["meta"]
     clip_start = float(meta.get("clipStart", 0.0))
     duration = args.duration or float(meta.get("duration", 30.0))
+    fade_in = float(meta.get("fadeIn", 0.0) or 0.0)
+    fade_out = float(meta.get("fadeOut", 0.0) or 0.0)
     source = project / meta.get("source", "source.webm")
     if not source.exists():
         source = project / "source.webm"
@@ -341,6 +343,18 @@ def main():
     if not out.is_absolute():
         out = ROOT / out
     out.parent.mkdir(parents=True, exist_ok=True)
+    vfade = ""
+    if fade_in > 0:
+        vfade += f",fade=t=in:st=0:d={fade_in:.3f}"
+    if fade_out > 0:
+        vfade += f",fade=t=out:st={max(0, duration - fade_out):.3f}:d={fade_out:.3f}"
+    afade = []
+    if fade_in > 0:
+        afade.append(f"afade=t=in:st=0:d={fade_in:.3f}")
+    if fade_out > 0:
+        afade.append(
+            f"afade=t=out:st={max(0, duration - fade_out):.3f}:d={fade_out:.3f}"
+        )
     cmd = [
         "ffmpeg",
         "-y",
@@ -355,7 +369,7 @@ def main():
         "-filter_complex",
         f"[1:v]fps={args.fps},setsar=1[bg];"
         "[0:v]setsar=1[fg];"
-        "[bg][fg]overlay=0:0:format=auto,format=yuv420p[v]",
+        f"[bg][fg]overlay=0:0:format=auto,format=yuv420p{vfade}[v]",
         "-map",
         "[v]",
         "-map",
@@ -378,6 +392,10 @@ def main():
         "+faststart",
         str(out),
     ]
+    if afade:
+        # insert -af before output
+        cmd.insert(-1, "-af")
+        cmd.insert(-1, ",".join(afade))
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:
         sys.stderr.write(r.stderr[-3000:] + "\n")

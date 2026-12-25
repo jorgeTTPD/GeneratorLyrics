@@ -31,3 +31,7 @@ projects/*/out/
 # Keep who-i-am CI assets
 !projects/who-i-am/background.mp4
 !projects/who-i-am/audio.flac
+
+# Keep dreamin CI assets
+!projects/dreamin/source.mp4
+!projects/dreamin/cover.jpg
