@@ -1,0 +1,1053 @@
+{
+  "version": 1,
+  "meta": {
+    "title": "Grease Lightning",
+    "artist": "John Travolta",
+    "album": "Grease",
+    "cover": "cover.jpg",
+    "audio": "source.mp4",
+    "duration": 60.0,
+    "language": "en",
+    "fps": 30,
+    "offset_ms": 0,
+    "songDuration": 60.0,
+    "songStart": 0.0,
+    "songEnd": 60.0,
+    "clipStart": 0.0,
+    "clipEnd": 60.0,
+    "source": "source.mp4",
+    "background": "source.mp4",
+    "audioSource": "source.mp4",
+    "fadeIn": 0.0,
+    "fadeOut": 2.0,
+    "font": "Anton"
+  },
+  "source": {
+    "audio": "source.mp4",
+    "background": "source.mp4",
+    "provider": "whisper-small.en+official-lyrics"
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "label": "Verse+Chorus",
+      "lines": [
+        {
+          "id": "l1",
+          "text": "We'll get some overhead lifters, then some four barrel quads, oh yeah",
+          "translation": "Le pondremos elevadores de válvulas y cuatro carburadores, oh yeah",
+          "start": 0.0,
+          "end": 4.36,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "We'll",
+              "start": 0.0,
+              "end": 0.389
+            },
+            {
+              "t": "get",
+              "start": 0.389,
+              "end": 0.623
+            },
+            {
+              "t": "some",
+              "start": 0.623,
+              "end": 0.934
+            },
+            {
+              "t": "overhead",
+              "start": 0.934,
+              "end": 1.557
+            },
+            {
+              "t": "lifters,",
+              "start": 1.557,
+              "end": 2.102
+            },
+            {
+              "t": "then",
+              "start": 2.102,
+              "end": 2.414
+            },
+            {
+              "t": "some",
+              "start": 2.414,
+              "end": 2.725
+            },
+            {
+              "t": "four",
+              "start": 2.725,
+              "end": 3.036
+            },
+            {
+              "t": "barrel",
+              "start": 3.036,
+              "end": 3.504
+            },
+            {
+              "t": "quads,",
+              "start": 3.504,
+              "end": 3.893
+            },
+            {
+              "t": "oh",
+              "start": 3.893,
+              "end": 4.049
+            },
+            {
+              "t": "yeah",
+              "start": 4.049,
+              "end": 4.36
+            }
+          ]
+        },
+        {
+          "id": "l2",
+          "text": "(Keep talking, whoa, keep talking)",
+          "translation": "(Sigue hablando, oh, sigue hablando)",
+          "start": 4.36,
+          "end": 7.06,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "(Keep",
+              "start": 4.36,
+              "end": 4.775
+            },
+            {
+              "t": "talking,",
+              "start": 4.775,
+              "end": 5.502
+            },
+            {
+              "t": "whoa,",
+              "start": 5.502,
+              "end": 5.918
+            },
+            {
+              "t": "keep",
+              "start": 5.918,
+              "end": 6.333
+            },
+            {
+              "t": "talking)",
+              "start": 6.333,
+              "end": 7.06
+            }
+          ]
+        },
+        {
+          "id": "l3",
+          "text": "A fuel injection cutoff and chrome plated rods, oh yeah",
+          "translation": "Inyección de combustible y bielas cromadas, oh yeah",
+          "start": 7.28,
+          "end": 10.42,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "A",
+              "start": 7.28,
+              "end": 7.35
+            },
+            {
+              "t": "fuel",
+              "start": 7.35,
+              "end": 7.629
+            },
+            {
+              "t": "injection",
+              "start": 7.629,
+              "end": 8.257
+            },
+            {
+              "t": "cutoff",
+              "start": 8.257,
+              "end": 8.676
+            },
+            {
+              "t": "and",
+              "start": 8.676,
+              "end": 8.885
+            },
+            {
+              "t": "chrome",
+              "start": 8.885,
+              "end": 9.304
+            },
+            {
+              "t": "plated",
+              "start": 9.304,
+              "end": 9.722
+            },
+            {
+              "t": "rods,",
+              "start": 9.722,
+              "end": 10.001
+            },
+            {
+              "t": "oh",
+              "start": 10.001,
+              "end": 10.141
+            },
+            {
+              "t": "yeah",
+              "start": 10.141,
+              "end": 10.42
+            }
+          ]
+        },
+        {
+          "id": "l4",
+          "text": "(I'll get the money, I'll kill to get the money)",
+          "translation": "(Conseguiré el dinero, mataría por conseguirlo)",
+          "start": 10.42,
+          "end": 12.88,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "(I'll",
+              "start": 10.42,
+              "end": 10.693
+            },
+            {
+              "t": "get",
+              "start": 10.693,
+              "end": 10.898
+            },
+            {
+              "t": "the",
+              "start": 10.898,
+              "end": 11.103
+            },
+            {
+              "t": "money,",
+              "start": 11.103,
+              "end": 11.445
+            },
+            {
+              "t": "I'll",
+              "start": 11.445,
+              "end": 11.718
+            },
+            {
+              "t": "kill",
+              "start": 11.718,
+              "end": 11.992
+            },
+            {
+              "t": "to",
+              "start": 11.992,
+              "end": 12.128
+            },
+            {
+              "t": "get",
+              "start": 12.128,
+              "end": 12.333
+            },
+            {
+              "t": "the",
+              "start": 12.333,
+              "end": 12.538
+            },
+            {
+              "t": "money)",
+              "start": 12.538,
+              "end": 12.88
+            }
+          ]
+        },
+        {
+          "id": "l5",
+          "text": "With a four speed on the floor they'll be waiting at the door",
+          "translation": "Con una velocidades en el suelo, la esperarán en la puerta",
+          "start": 13.04,
+          "end": 15.88,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "With",
+              "start": 13.04,
+              "end": 13.272
+            },
+            {
+              "t": "a",
+              "start": 13.272,
+              "end": 13.33
+            },
+            {
+              "t": "four",
+              "start": 13.33,
+              "end": 13.562
+            },
+            {
+              "t": "speed",
+              "start": 13.562,
+              "end": 13.851
+            },
+            {
+              "t": "on",
+              "start": 13.851,
+              "end": 13.967
+            },
+            {
+              "t": "the",
+              "start": 13.967,
+              "end": 14.141
+            },
+            {
+              "t": "floor",
+              "start": 14.141,
+              "end": 14.431
+            },
+            {
+              "t": "they'll",
+              "start": 14.431,
+              "end": 14.837
+            },
+            {
+              "t": "be",
+              "start": 14.837,
+              "end": 14.953
+            },
+            {
+              "t": "waiting",
+              "start": 14.953,
+              "end": 15.358
+            },
+            {
+              "t": "at",
+              "start": 15.358,
+              "end": 15.474
+            },
+            {
+              "t": "the",
+              "start": 15.474,
+              "end": 15.648
+            },
+            {
+              "t": "door",
+              "start": 15.648,
+              "end": 15.88
+            }
+          ]
+        },
+        {
+          "id": "l6",
+          "text": "You know that ain't no shit, we'll be getting lots of tit",
+          "translation": "Sabes que no es una mierda, tendremos muchas tetas",
+          "start": 15.88,
+          "end": 18.86,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "You",
+              "start": 15.88,
+              "end": 16.079
+            },
+            {
+              "t": "know",
+              "start": 16.079,
+              "end": 16.344
+            },
+            {
+              "t": "that",
+              "start": 16.344,
+              "end": 16.608
+            },
+            {
+              "t": "ain't",
+              "start": 16.608,
+              "end": 16.94
+            },
+            {
+              "t": "no",
+              "start": 16.94,
+              "end": 17.072
+            },
+            {
+              "t": "shit,",
+              "start": 17.072,
+              "end": 17.337
+            },
+            {
+              "t": "we'll",
+              "start": 17.337,
+              "end": 17.668
+            },
+            {
+              "t": "be",
+              "start": 17.668,
+              "end": 17.8
+            },
+            {
+              "t": "getting",
+              "start": 17.8,
+              "end": 18.264
+            },
+            {
+              "t": "lots",
+              "start": 18.264,
+              "end": 18.529
+            },
+            {
+              "t": "of",
+              "start": 18.529,
+              "end": 18.661
+            },
+            {
+              "t": "tit",
+              "start": 18.661,
+              "end": 18.86
+            }
+          ]
+        },
+        {
+          "id": "l7",
+          "text": "Grease Lightning",
+          "translation": "Grease Lightning",
+          "start": 18.86,
+          "end": 19.72,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "Grease",
+              "start": 18.86,
+              "end": 19.204
+            },
+            {
+              "t": "Lightning",
+              "start": 19.204,
+              "end": 19.72
+            }
+          ]
+        },
+        {
+          "id": "l8",
+          "text": "Go, go, go, go, go, go, go, go, go, go",
+          "translation": "Go, go, go, go, go, go, go, go, go, go",
+          "start": 19.72,
+          "end": 22.2,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "Go,",
+              "start": 19.72,
+              "end": 19.968
+            },
+            {
+              "t": "go,",
+              "start": 19.968,
+              "end": 20.216
+            },
+            {
+              "t": "go,",
+              "start": 20.216,
+              "end": 20.464
+            },
+            {
+              "t": "go,",
+              "start": 20.464,
+              "end": 20.712
+            },
+            {
+              "t": "go,",
+              "start": 20.712,
+              "end": 20.96
+            },
+            {
+              "t": "go,",
+              "start": 20.96,
+              "end": 21.208
+            },
+            {
+              "t": "go,",
+              "start": 21.208,
+              "end": 21.456
+            },
+            {
+              "t": "go,",
+              "start": 21.456,
+              "end": 21.704
+            },
+            {
+              "t": "go,",
+              "start": 21.704,
+              "end": 21.952
+            },
+            {
+              "t": "go",
+              "start": 21.952,
+              "end": 22.2
+            }
+          ]
+        },
+        {
+          "id": "l9",
+          "text": "Go grease lightning you're burning up the quarter mile",
+          "translation": "Vamos Grease Lightning, quemando el cuarto de milla",
+          "start": 22.2,
+          "end": 25.54,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "Go",
+              "start": 22.2,
+              "end": 22.345
+            },
+            {
+              "t": "grease",
+              "start": 22.345,
+              "end": 22.781
+            },
+            {
+              "t": "lightning",
+              "start": 22.781,
+              "end": 23.434
+            },
+            {
+              "t": "you're",
+              "start": 23.434,
+              "end": 23.87
+            },
+            {
+              "t": "burning",
+              "start": 23.87,
+              "end": 24.378
+            },
+            {
+              "t": "up",
+              "start": 24.378,
+              "end": 24.523
+            },
+            {
+              "t": "the",
+              "start": 24.523,
+              "end": 24.741
+            },
+            {
+              "t": "quarter",
+              "start": 24.741,
+              "end": 25.25
+            },
+            {
+              "t": "mile",
+              "start": 25.25,
+              "end": 25.54
+            }
+          ]
+        },
+        {
+          "id": "l10",
+          "text": "(Grease lightning, go grease lightning)",
+          "translation": "(Grease lightning, vamos grease lightning)",
+          "start": 25.54,
+          "end": 28.24,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "(Grease",
+              "start": 25.54,
+              "end": 26.046
+            },
+            {
+              "t": "lightning,",
+              "start": 26.046,
+              "end": 26.806
+            },
+            {
+              "t": "go",
+              "start": 26.806,
+              "end": 26.974
+            },
+            {
+              "t": "grease",
+              "start": 26.974,
+              "end": 27.481
+            },
+            {
+              "t": "lightning)",
+              "start": 27.481,
+              "end": 28.24
+            }
+          ]
+        },
+        {
+          "id": "l11",
+          "text": "Go grease lightning you're coasting through the heat lap trials",
+          "translation": "Vamos Grease Lightning, a toda velocidad en las pruebas",
+          "start": 28.24,
+          "end": 31.7,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "Go",
+              "start": 28.24,
+              "end": 28.368
+            },
+            {
+              "t": "grease",
+              "start": 28.368,
+              "end": 28.753
+            },
+            {
+              "t": "lightning",
+              "start": 28.753,
+              "end": 29.329
+            },
+            {
+              "t": "you're",
+              "start": 29.329,
+              "end": 29.714
+            },
+            {
+              "t": "coasting",
+              "start": 29.714,
+              "end": 30.226
+            },
+            {
+              "t": "through",
+              "start": 30.226,
+              "end": 30.675
+            },
+            {
+              "t": "the",
+              "start": 30.675,
+              "end": 30.867
+            },
+            {
+              "t": "heat",
+              "start": 30.867,
+              "end": 31.123
+            },
+            {
+              "t": "lap",
+              "start": 31.123,
+              "end": 31.316
+            },
+            {
+              "t": "trials",
+              "start": 31.316,
+              "end": 31.7
+            }
+          ]
+        },
+        {
+          "id": "l12",
+          "text": "(Grease lightning, go grease lightning)",
+          "translation": "(Grease lightning, vamos grease lightning)",
+          "start": 31.7,
+          "end": 32.96,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "(Grease",
+              "start": 31.7,
+              "end": 31.936
+            },
+            {
+              "t": "lightning,",
+              "start": 31.936,
+              "end": 32.291
+            },
+            {
+              "t": "go",
+              "start": 32.291,
+              "end": 32.369
+            },
+            {
+              "t": "grease",
+              "start": 32.369,
+              "end": 32.606
+            },
+            {
+              "t": "lightning)",
+              "start": 32.606,
+              "end": 32.96
+            }
+          ]
+        },
+        {
+          "id": "l13",
+          "text": "You are supreme, the chicks'll cream for grease lightning",
+          "translation": "Eres el mejor, las chicas enloquecen por Grease Lightning",
+          "start": 32.96,
+          "end": 37.86,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "You",
+              "start": 32.96,
+              "end": 33.266
+            },
+            {
+              "t": "are",
+              "start": 33.266,
+              "end": 33.572
+            },
+            {
+              "t": "supreme,",
+              "start": 33.572,
+              "end": 34.287
+            },
+            {
+              "t": "the",
+              "start": 34.287,
+              "end": 34.593
+            },
+            {
+              "t": "chicks'll",
+              "start": 34.593,
+              "end": 35.512
+            },
+            {
+              "t": "cream",
+              "start": 35.512,
+              "end": 36.023
+            },
+            {
+              "t": "for",
+              "start": 36.023,
+              "end": 36.329
+            },
+            {
+              "t": "grease",
+              "start": 36.329,
+              "end": 36.941
+            },
+            {
+              "t": "lightning",
+              "start": 36.941,
+              "end": 37.86
+            }
+          ]
+        },
+        {
+          "id": "l14",
+          "text": "Go, go, go, go, go, go, go, go, go, go",
+          "translation": "Go, go, go, go, go, go, go, go, go, go",
+          "start": 37.86,
+          "end": 40.04,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "Go,",
+              "start": 37.86,
+              "end": 38.078
+            },
+            {
+              "t": "go,",
+              "start": 38.078,
+              "end": 38.296
+            },
+            {
+              "t": "go,",
+              "start": 38.296,
+              "end": 38.514
+            },
+            {
+              "t": "go,",
+              "start": 38.514,
+              "end": 38.732
+            },
+            {
+              "t": "go,",
+              "start": 38.732,
+              "end": 38.95
+            },
+            {
+              "t": "go,",
+              "start": 38.95,
+              "end": 39.168
+            },
+            {
+              "t": "go,",
+              "start": 39.168,
+              "end": 39.386
+            },
+            {
+              "t": "go,",
+              "start": 39.386,
+              "end": 39.604
+            },
+            {
+              "t": "go,",
+              "start": 39.604,
+              "end": 39.822
+            },
+            {
+              "t": "go",
+              "start": 39.822,
+              "end": 40.04
+            }
+          ]
+        },
+        {
+          "id": "l15",
+          "text": "We'll get some purple fringe tail lights and thirty inch fins, oh yeah",
+          "translation": "Le pondremos luces traseras con fleco y aletas de treinta pulgadas, oh yeah",
+          "start": 40.04,
+          "end": 43.46,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "We'll",
+              "start": 40.04,
+              "end": 40.34
+            },
+            {
+              "t": "get",
+              "start": 40.34,
+              "end": 40.52
+            },
+            {
+              "t": "some",
+              "start": 40.52,
+              "end": 40.76
+            },
+            {
+              "t": "purple",
+              "start": 40.76,
+              "end": 41.12
+            },
+            {
+              "t": "fringe",
+              "start": 41.12,
+              "end": 41.48
+            },
+            {
+              "t": "tail",
+              "start": 41.48,
+              "end": 41.72
+            },
+            {
+              "t": "lights",
+              "start": 41.72,
+              "end": 42.08
+            },
+            {
+              "t": "and",
+              "start": 42.08,
+              "end": 42.26
+            },
+            {
+              "t": "thirty",
+              "start": 42.26,
+              "end": 42.62
+            },
+            {
+              "t": "inch",
+              "start": 42.62,
+              "end": 42.86
+            },
+            {
+              "t": "fins,",
+              "start": 42.86,
+              "end": 43.1
+            },
+            {
+              "t": "oh",
+              "start": 43.1,
+              "end": 43.22
+            },
+            {
+              "t": "yeah",
+              "start": 43.22,
+              "end": 43.46
+            }
+          ]
+        },
+        {
+          "id": "l16",
+          "text": "A Palomino dashboard and duel muffler twins, oh yeah",
+          "translation": "Un salpicadero Palomino y escape doble, oh yeah",
+          "start": 45.96,
+          "end": 49.52,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "A",
+              "start": 45.96,
+              "end": 46.043
+            },
+            {
+              "t": "Palomino",
+              "start": 46.043,
+              "end": 46.705
+            },
+            {
+              "t": "dashboard",
+              "start": 46.705,
+              "end": 47.45
+            },
+            {
+              "t": "and",
+              "start": 47.45,
+              "end": 47.699
+            },
+            {
+              "t": "duel",
+              "start": 47.699,
+              "end": 48.03
+            },
+            {
+              "t": "muffler",
+              "start": 48.03,
+              "end": 48.609
+            },
+            {
+              "t": "twins,",
+              "start": 48.609,
+              "end": 49.023
+            },
+            {
+              "t": "oh",
+              "start": 49.023,
+              "end": 49.189
+            },
+            {
+              "t": "yeah",
+              "start": 49.189,
+              "end": 49.52
+            }
+          ]
+        },
+        {
+          "id": "l17",
+          "text": "With new pistols, plugs, and shocks, I can get off my rocks",
+          "translation": "Con inyectores, bujías y amortiguadores nuevos, me puedo desmontar",
+          "start": 51.5,
+          "end": 54.94,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "With",
+              "start": 51.5,
+              "end": 51.806
+            },
+            {
+              "t": "new",
+              "start": 51.806,
+              "end": 52.035
+            },
+            {
+              "t": "pistols,",
+              "start": 52.035,
+              "end": 52.57
+            },
+            {
+              "t": "plugs,",
+              "start": 52.57,
+              "end": 52.952
+            },
+            {
+              "t": "and",
+              "start": 52.952,
+              "end": 53.182
+            },
+            {
+              "t": "shocks,",
+              "start": 53.182,
+              "end": 53.64
+            },
+            {
+              "t": "I",
+              "start": 53.64,
+              "end": 53.717
+            },
+            {
+              "t": "can",
+              "start": 53.717,
+              "end": 53.946
+            },
+            {
+              "t": "get",
+              "start": 53.946,
+              "end": 54.176
+            },
+            {
+              "t": "off",
+              "start": 54.176,
+              "end": 54.405
+            },
+            {
+              "t": "my",
+              "start": 54.405,
+              "end": 54.558
+            },
+            {
+              "t": "rocks",
+              "start": 54.558,
+              "end": 54.94
+            }
+          ]
+        },
+        {
+          "id": "l18",
+          "text": "You know that I ain't bragging, she's a real pussy wagon",
+          "translation": "No es que me jacte, pero es una máquina increíble",
+          "start": 54.94,
+          "end": 57.96,
+          "confidence": 0.9,
+          "words": [
+            {
+              "t": "You",
+              "start": 54.94,
+              "end": 55.141
+            },
+            {
+              "t": "know",
+              "start": 55.141,
+              "end": 55.41
+            },
+            {
+              "t": "that",
+              "start": 55.41,
+              "end": 55.678
+            },
+            {
+              "t": "I",
+              "start": 55.678,
+              "end": 55.745
+            },
+            {
+              "t": "ain't",
+              "start": 55.745,
+              "end": 56.081
+            },
+            {
+              "t": "bragging,",
+              "start": 56.081,
+              "end": 56.618
+            },
+            {
+              "t": "she's",
+              "start": 56.618,
+              "end": 56.953
+            },
+            {
+              "t": "a",
+              "start": 56.953,
+              "end": 57.02
+            },
+            {
+              "t": "real",
+              "start": 57.02,
+              "end": 57.289
+            },
+            {
+              "t": "pussy",
+              "start": 57.289,
+              "end": 57.624
+            },
+            {
+              "t": "wagon",
+              "start": 57.624,
+              "end": 57.96
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

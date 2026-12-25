@@ -35,3 +35,7 @@ projects/*/out/
 # Keep dreamin CI assets
 !projects/dreamin/source.mp4
 !projects/dreamin/cover.jpg
+
+# Keep grease CI assets
+!projects/grease/source.mp4
+!projects/grease/cover.jpg

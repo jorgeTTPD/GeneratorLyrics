@@ -32,6 +32,14 @@ on:
         description: "AAC bitrate"
         required: true
         default: "192k"
+      bg:
+        description: "Background: square (blurred 1:1) or video (source aspect, UI centered)"
+        required: true
+        default: "square"
+        type: choice
+        options:
+          - square
+          - video
 
 jobs:
   render:
@@ -77,6 +85,7 @@ jobs:
             --crf "${{ inputs.crf }}" \
             --preset "${{ inputs.preset }}" \
             --audio-bitrate "${{ inputs.audio_bitrate }}" \
+            --bg "${{ inputs.bg }}" \
             --out "projects/${{ inputs.project }}/out/${{ inputs.project }}-${{ matrix.lang }}-${{ inputs.resolution }}.mp4"
 
       - name: Upload video artifact

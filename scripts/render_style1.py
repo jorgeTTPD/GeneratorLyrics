@@ -256,6 +256,7 @@ def main():
     ap.add_argument("--audio-bitrate", default="192k")
     ap.add_argument("--out", required=True)
     ap.add_argument("--chrome", default=None)
+    ap.add_argument("--bg", default="square", choices=["square", "video"])
     ap.add_argument("--keep", action="store_true")
     args = ap.parse_args()
 
@@ -302,16 +303,41 @@ def main():
         ]
     )
 
-    # blurred background upscaled to target size
-    S = args.size
+    # background: blurred square (square) or the source video at its own aspect (video)
     bg = work / "bg_blur.mp4"
-    vf = (
-        "scale=540:540:force_original_aspect_ratio=increase,"
-        "crop=540:540:(in_w-540)/2:(in_h-540)/2,"
-        "gblur=sigma=2.5,"
-        f"scale={S}:{S}:flags=bicubic,"
-        "eq=brightness=-0.12:saturation=0.85,vignette=PI/4,setsar=1,format=yuv420p"
-    )
+    if args.bg == "video":
+        pr = run(
+            [
+                "ffprobe",
+                "-v",
+                "error",
+                "-select_streams",
+                "v:0",
+                "-show_entries",
+                "stream=width,height",
+                "-of",
+                "csv=p=0",
+                str(source),
+            ]
+        )
+        sw, sh = [int(x) for x in pr.stdout.strip().splitlines()[0].split(",")[:2]]
+        out_w = args.size - (args.size % 2)
+        out_h = int(round(out_w * sh / sw))
+        out_h -= out_h % 2
+        S = out_h
+        overlay_xy = "(W-w)/2:0"
+        vf = f"scale={out_w}:{out_h}:flags=bicubic,setsar=1,format=yuv420p"
+    else:
+        S = args.size
+        out_w = out_h = S
+        overlay_xy = "0:0"
+        vf = (
+            "scale=540:540:force_original_aspect_ratio=increase,"
+            "crop=540:540:(in_w-540)/2:(in_h-540)/2,"
+            "gblur=sigma=2.5,"
+            f"scale={S}:{S}:flags=bicubic,"
+            "eq=brightness=-0.12:saturation=0.85,vignette=PI/4,setsar=1,format=yuv420p"
+        )
     run(
         [
             "ffmpeg",
@@ -369,7 +395,7 @@ def main():
         "-filter_complex",
         f"[1:v]fps={args.fps},setsar=1[bg];"
         "[0:v]setsar=1[fg];"
-        f"[bg][fg]overlay=0:0:format=auto,format=yuv420p{vfade}[v]",
+        f"[bg][fg]overlay={overlay_xy}:format=auto,format=yuv420p{vfade}[v]",
         "-map",
         "[v]",
         "-map",
@@ -403,7 +429,8 @@ def main():
     if not args.keep:
         shutil.rmtree(work, ignore_errors=True)
     print(
-        f"OK {out} ({total} frames, {S}x{S}, {args.fps}fps, crf {args.crf})", flush=True
+        f"OK {out} ({total} frames, {out_w}x{out_h}, {args.fps}fps, crf {args.crf})",
+        flush=True,
     )
 
 
