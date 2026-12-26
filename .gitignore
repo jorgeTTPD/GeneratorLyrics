@@ -39,3 +39,9 @@ projects/*/out/
 # Keep grease CI assets
 !projects/grease/source.mp4
 !projects/grease/cover.jpg
+
+# Keep godzilla CI assets
+!projects/godzilla/source.mp4
+!projects/godzilla/cover.jpg
+!projects/godzilla/lyrics_en.txt
+!projects/godzilla/lyrics_es.txt

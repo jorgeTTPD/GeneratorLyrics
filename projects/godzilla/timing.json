@@ -1,0 +1,1302 @@
+{
+  "version": 1,
+  "meta": {
+    "title": "Godzilla",
+    "artist": "Eminem, Juice WRLD",
+    "album": "Music to Be Murdered By",
+    "cover": "cover.jpg",
+    "audio": "projects/godzilla/source.mp4",
+    "duration": 56.9,
+    "language": "en",
+    "fps": 30,
+    "offset_ms": 0,
+    "songDuration": 266.136,
+    "clipStart": 74.1,
+    "clipEnd": 131.0,
+    "source": "source.mp4",
+    "fadeIn": 0.0,
+    "fadeOut": 2.0
+  },
+  "source": {
+    "lyrics_file": "projects/godzilla/lyrics_en.txt",
+    "aligner": {
+      "name": "faster-whisper",
+      "model": "/home/jorge/.cache/whisper-medium"
+    }
+  },
+  "sections": [
+    {
+      "id": "frag",
+      "label": "1:14–2:10",
+      "lines": [
+        {
+          "id": "l1",
+          "text": "This is just the song to go ballistic on",
+          "start": 74.82,
+          "end": 76.62,
+          "words": [
+            {
+              "t": "This",
+              "start": 74.82,
+              "end": 75.06
+            },
+            {
+              "t": "is",
+              "start": 75.06,
+              "end": 75.24
+            },
+            {
+              "t": "just",
+              "start": 75.24,
+              "end": 75.42
+            },
+            {
+              "t": "the",
+              "start": 75.42,
+              "end": 75.6
+            },
+            {
+              "t": "song",
+              "start": 75.62,
+              "end": 75.76
+            },
+            {
+              "t": "to",
+              "start": 75.76,
+              "end": 75.92
+            },
+            {
+              "t": "go",
+              "start": 75.92,
+              "end": 76.06
+            },
+            {
+              "t": "ballistic",
+              "start": 76.06,
+              "end": 76.38
+            },
+            {
+              "t": "on",
+              "start": 76.38,
+              "end": 76.62
+            }
+          ],
+          "translation": "Esta es solo la canción para desatarme"
+        },
+        {
+          "id": "l2",
+          "text": "You just pulled a pistol on the guy with a missile launcher",
+          "start": 76.62,
+          "end": 78.72,
+          "words": [
+            {
+              "t": "You",
+              "start": 76.62,
+              "end": 76.84
+            },
+            {
+              "t": "just",
+              "start": 76.84,
+              "end": 77.04
+            },
+            {
+              "t": "pulled",
+              "start": 77.04,
+              "end": 77.14
+            },
+            {
+              "t": "a",
+              "start": 77.14,
+              "end": 77.24
+            },
+            {
+              "t": "pistol",
+              "start": 77.24,
+              "end": 77.52
+            },
+            {
+              "t": "on",
+              "start": 77.52,
+              "end": 77.68
+            },
+            {
+              "t": "the",
+              "start": 77.68,
+              "end": 77.8
+            },
+            {
+              "t": "guy",
+              "start": 77.8,
+              "end": 77.9
+            },
+            {
+              "t": "with",
+              "start": 77.9,
+              "end": 78.06
+            },
+            {
+              "t": "a",
+              "start": 78.06,
+              "end": 78.18
+            },
+            {
+              "t": "missile",
+              "start": 78.18,
+              "end": 78.48
+            },
+            {
+              "t": "launcher",
+              "start": 78.48,
+              "end": 78.72
+            }
+          ],
+          "translation": "Acabas de sacarle una pistola al tipo con el lanzamisiles"
+        },
+        {
+          "id": "l3",
+          "text": "I'm just a Loch Ness, the mythological",
+          "start": 78.72,
+          "end": 80.9,
+          "words": [
+            {
+              "t": "I'm",
+              "start": 78.72,
+              "end": 79.24
+            },
+            {
+              "t": "just",
+              "start": 79.24,
+              "end": 79.48
+            },
+            {
+              "t": "a",
+              "start": 79.48,
+              "end": 79.64
+            },
+            {
+              "t": "Loch",
+              "start": 79.64,
+              "end": 79.813
+            },
+            {
+              "t": "Ness,",
+              "start": 79.813,
+              "end": 79.987
+            },
+            {
+              "t": "the",
+              "start": 79.987,
+              "end": 80.16
+            },
+            {
+              "t": "mythological",
+              "start": 80.16,
+              "end": 80.9
+            }
+          ],
+          "translation": "Solo soy el Nessie, el mitológico"
+        },
+        {
+          "id": "l4",
+          "text": "Quick to tell a bitch screw off like a fifth of vodka",
+          "start": 80.9,
+          "end": 83.06,
+          "words": [
+            {
+              "t": "Quick",
+              "start": 80.9,
+              "end": 81.18
+            },
+            {
+              "t": "to",
+              "start": 81.18,
+              "end": 81.28
+            },
+            {
+              "t": "tell",
+              "start": 81.28,
+              "end": 81.5
+            },
+            {
+              "t": "a",
+              "start": 81.5,
+              "end": 81.58
+            },
+            {
+              "t": "bitch",
+              "start": 81.58,
+              "end": 81.7
+            },
+            {
+              "t": "screw",
+              "start": 81.7,
+              "end": 81.9
+            },
+            {
+              "t": "off",
+              "start": 81.9,
+              "end": 82.08
+            },
+            {
+              "t": "like",
+              "start": 82.08,
+              "end": 82.3
+            },
+            {
+              "t": "a",
+              "start": 82.3,
+              "end": 82.5
+            },
+            {
+              "t": "fifth",
+              "start": 82.5,
+              "end": 82.68
+            },
+            {
+              "t": "of",
+              "start": 82.68,
+              "end": 82.9
+            },
+            {
+              "t": "vodka",
+              "start": 82.9,
+              "end": 83.06
+            }
+          ],
+          "translation": "Rápido en mandar a una tía a largarse, como una botella de vodka"
+        },
+        {
+          "id": "l5",
+          "text": "When you twist the top of the bottle, I'm a",
+          "start": 83.06,
+          "end": 84.62,
+          "words": [
+            {
+              "t": "When",
+              "start": 83.06,
+              "end": 83.22
+            },
+            {
+              "t": "you",
+              "start": 83.22,
+              "end": 83.34
+            },
+            {
+              "t": "twist",
+              "start": 83.34,
+              "end": 83.58
+            },
+            {
+              "t": "the",
+              "start": 83.58,
+              "end": 83.7
+            },
+            {
+              "t": "top",
+              "start": 83.7,
+              "end": 83.86
+            },
+            {
+              "t": "of",
+              "start": 83.86,
+              "end": 84.0
+            },
+            {
+              "t": "the",
+              "start": 84.0,
+              "end": 84.16
+            },
+            {
+              "t": "bottle,",
+              "start": 84.16,
+              "end": 84.34
+            },
+            {
+              "t": "I'm",
+              "start": 84.34,
+              "end": 84.6
+            },
+            {
+              "t": "a",
+              "start": 84.6,
+              "end": 84.62
+            }
+          ],
+          "translation": "Cuando destapas la botella, me convierto en"
+        },
+        {
+          "id": "l6",
+          "text": "Monster",
+          "start": 84.62,
+          "end": 85.0,
+          "words": [
+            {
+              "t": "Monster",
+              "start": 84.62,
+              "end": 85.0
+            }
+          ],
+          "translation": "Monstruo"
+        },
+        {
+          "id": "l7",
+          "text": "You get in my way, I'ma feed you to the monster",
+          "start": 85.0,
+          "end": 88.0,
+          "words": [
+            {
+              "t": "You",
+              "start": 85.0,
+              "end": 85.48
+            },
+            {
+              "t": "get",
+              "start": 85.48,
+              "end": 85.76
+            },
+            {
+              "t": "in",
+              "start": 85.76,
+              "end": 85.9
+            },
+            {
+              "t": "my",
+              "start": 85.9,
+              "end": 86.14
+            },
+            {
+              "t": "way,",
+              "start": 86.14,
+              "end": 86.42
+            },
+            {
+              "t": "I'ma",
+              "start": 86.44,
+              "end": 86.82
+            },
+            {
+              "t": "feed",
+              "start": 86.82,
+              "end": 86.96
+            },
+            {
+              "t": "you",
+              "start": 86.96,
+              "end": 87.22
+            },
+            {
+              "t": "to",
+              "start": 87.22,
+              "end": 87.36
+            },
+            {
+              "t": "the",
+              "start": 87.36,
+              "end": 87.52
+            },
+            {
+              "t": "monster",
+              "start": 87.52,
+              "end": 88.0
+            }
+          ],
+          "translation": "Si te pones en mi camino, te voy a alimentar al monstruo"
+        },
+        {
+          "id": "l8",
+          "text": "I'm normal during the day, but at night, turn to a monster",
+          "start": 88.0,
+          "end": 90.94,
+          "words": [
+            {
+              "t": "I'm",
+              "start": 88.0,
+              "end": 88.34
+            },
+            {
+              "t": "normal",
+              "start": 88.34,
+              "end": 88.56
+            },
+            {
+              "t": "during",
+              "start": 88.56,
+              "end": 88.86
+            },
+            {
+              "t": "the",
+              "start": 88.86,
+              "end": 89.08
+            },
+            {
+              "t": "day,",
+              "start": 89.08,
+              "end": 89.3
+            },
+            {
+              "t": "but",
+              "start": 89.32,
+              "end": 89.5
+            },
+            {
+              "t": "at",
+              "start": 89.5,
+              "end": 89.72
+            },
+            {
+              "t": "night,",
+              "start": 89.72,
+              "end": 89.9
+            },
+            {
+              "t": "turn",
+              "start": 89.9,
+              "end": 90.26
+            },
+            {
+              "t": "to",
+              "start": 90.26,
+              "end": 90.62
+            },
+            {
+              "t": "a",
+              "start": 90.62,
+              "end": 90.72
+            },
+            {
+              "t": "monster",
+              "start": 90.72,
+              "end": 90.94
+            }
+          ],
+          "translation": "De día soy normal, pero de noche me convierto en monstruo"
+        },
+        {
+          "id": "l9",
+          "text": "When the moon shines like Ice Road Truckers",
+          "start": 90.94,
+          "end": 93.98,
+          "words": [
+            {
+              "t": "When",
+              "start": 90.94,
+              "end": 91.32
+            },
+            {
+              "t": "the",
+              "start": 91.32,
+              "end": 91.56
+            },
+            {
+              "t": "moon",
+              "start": 91.56,
+              "end": 91.76
+            },
+            {
+              "t": "shines",
+              "start": 91.76,
+              "end": 92.14
+            },
+            {
+              "t": "like",
+              "start": 92.14,
+              "end": 92.6
+            },
+            {
+              "t": "Ice",
+              "start": 92.6,
+              "end": 92.98
+            },
+            {
+              "t": "Road",
+              "start": 92.98,
+              "end": 93.24
+            },
+            {
+              "t": "Truckers",
+              "start": 93.24,
+              "end": 93.98
+            }
+          ],
+          "translation": "Cuando la luna brilla como en Camiones en el Hielo"
+        },
+        {
+          "id": "l10",
+          "text": "I look like a villain outta those blockbusters",
+          "start": 93.98,
+          "end": 96.82,
+          "words": [
+            {
+              "t": "I",
+              "start": 93.98,
+              "end": 94.18
+            },
+            {
+              "t": "look",
+              "start": 94.18,
+              "end": 94.34
+            },
+            {
+              "t": "like",
+              "start": 94.34,
+              "end": 94.64
+            },
+            {
+              "t": "a",
+              "start": 94.64,
+              "end": 94.82
+            },
+            {
+              "t": "villain",
+              "start": 94.82,
+              "end": 95.1
+            },
+            {
+              "t": "outta",
+              "start": 95.1,
+              "end": 95.5
+            },
+            {
+              "t": "those",
+              "start": 95.5,
+              "end": 95.84
+            },
+            {
+              "t": "blockbusters",
+              "start": 95.84,
+              "end": 96.82
+            }
+          ],
+          "translation": "Parezco el villano de esas películas"
+        },
+        {
+          "id": "l11",
+          "text": "Godzilla, fire spitter, monster",
+          "start": 96.82,
+          "end": 98.9,
+          "words": [
+            {
+              "t": "Godzilla,",
+              "start": 96.82,
+              "end": 97.34
+            },
+            {
+              "t": "fire",
+              "start": 97.34,
+              "end": 97.86
+            },
+            {
+              "t": "spitter,",
+              "start": 97.86,
+              "end": 98.38
+            },
+            {
+              "t": "monster",
+              "start": 98.38,
+              "end": 98.9
+            }
+          ],
+          "translation": "Godzilla, escupifuego, monstruo"
+        },
+        {
+          "id": "l12",
+          "text": "Blood on the dance floor, and on the Louis V carpet",
+          "start": 98.9,
+          "end": 101.82,
+          "words": [
+            {
+              "t": "Blood",
+              "start": 98.9,
+              "end": 99.38
+            },
+            {
+              "t": "on",
+              "start": 99.38,
+              "end": 99.64
+            },
+            {
+              "t": "the",
+              "start": 99.64,
+              "end": 99.9
+            },
+            {
+              "t": "dance",
+              "start": 99.9,
+              "end": 100.06
+            },
+            {
+              "t": "floor,",
+              "start": 100.06,
+              "end": 100.38
+            },
+            {
+              "t": "and",
+              "start": 100.38,
+              "end": 100.4
+            },
+            {
+              "t": "on",
+              "start": 100.4,
+              "end": 100.42
+            },
+            {
+              "t": "the",
+              "start": 100.42,
+              "end": 100.44
+            },
+            {
+              "t": "Louis",
+              "start": 100.44,
+              "end": 100.86
+            },
+            {
+              "t": "V",
+              "start": 100.86,
+              "end": 101.24
+            },
+            {
+              "t": "carpet",
+              "start": 101.24,
+              "end": 101.82
+            }
+          ],
+          "translation": "Sangre en la pista de baile y en la alfombra Louis V"
+        },
+        {
+          "id": "l13",
+          "text": "Fire, Godzilla, fire, monster",
+          "start": 101.82,
+          "end": 104.84,
+          "words": [
+            {
+              "t": "Fire,",
+              "start": 101.82,
+              "end": 102.44
+            },
+            {
+              "t": "Godzilla,",
+              "start": 102.44,
+              "end": 103.5
+            },
+            {
+              "t": "fire,",
+              "start": 103.5,
+              "end": 104.06
+            },
+            {
+              "t": "monster",
+              "start": 104.06,
+              "end": 104.84
+            }
+          ],
+          "translation": "Fuego, Godzilla, fuego, monstruo"
+        },
+        {
+          "id": "l14",
+          "text": "Blood on the dance floor, and on the Louis V carpet",
+          "start": 104.84,
+          "end": 106.63,
+          "words": [
+            {
+              "t": "Blood",
+              "start": 104.84,
+              "end": 105.32
+            },
+            {
+              "t": "on",
+              "start": 105.32,
+              "end": 105.54
+            },
+            {
+              "t": "the",
+              "start": 105.54,
+              "end": 105.64
+            },
+            {
+              "t": "dance",
+              "start": 105.64,
+              "end": 105.98
+            },
+            {
+              "t": "floor,",
+              "start": 105.98,
+              "end": 106.28
+            },
+            {
+              "t": "and",
+              "start": 106.28,
+              "end": 106.29
+            },
+            {
+              "t": "on",
+              "start": 106.28,
+              "end": 106.29
+            },
+            {
+              "t": "the",
+              "start": 106.28,
+              "end": 106.29
+            },
+            {
+              "t": "Louis",
+              "start": 106.28,
+              "end": 106.62
+            },
+            {
+              "t": "V",
+              "start": 106.62,
+              "end": 106.63
+            },
+            {
+              "t": "carpet",
+              "start": 106.62,
+              "end": 106.63
+            }
+          ],
+          "translation": "Sangre en la pista de baile y en la alfombra Louis V"
+        },
+        {
+          "id": "l15",
+          "text": "If you never gave a damn, raise your hand",
+          "start": 106.62,
+          "end": 109.5,
+          "words": [
+            {
+              "t": "If",
+              "start": 106.62,
+              "end": 106.84
+            },
+            {
+              "t": "you",
+              "start": 106.84,
+              "end": 107.06
+            },
+            {
+              "t": "never",
+              "start": 107.06,
+              "end": 107.38
+            },
+            {
+              "t": "gave",
+              "start": 107.38,
+              "end": 107.64
+            },
+            {
+              "t": "a",
+              "start": 107.64,
+              "end": 107.86
+            },
+            {
+              "t": "damn,",
+              "start": 107.86,
+              "end": 108.4
+            },
+            {
+              "t": "raise",
+              "start": 108.4,
+              "end": 109.02
+            },
+            {
+              "t": "your",
+              "start": 109.02,
+              "end": 109.24
+            },
+            {
+              "t": "hand",
+              "start": 109.24,
+              "end": 109.5
+            }
+          ],
+          "translation": "Si nunca te importó, levanta la mano"
+        },
+        {
+          "id": "l16",
+          "text": "'Cause I'm about to set trip, vacation plans",
+          "start": 109.5,
+          "end": 112.4,
+          "words": [
+            {
+              "t": "'Cause",
+              "start": 109.5,
+              "end": 109.9
+            },
+            {
+              "t": "I'm",
+              "start": 109.9,
+              "end": 110.18
+            },
+            {
+              "t": "about",
+              "start": 110.18,
+              "end": 110.42
+            },
+            {
+              "t": "to",
+              "start": 110.42,
+              "end": 110.72
+            },
+            {
+              "t": "set",
+              "start": 110.72,
+              "end": 111.02
+            },
+            {
+              "t": "trip,",
+              "start": 111.02,
+              "end": 111.42
+            },
+            {
+              "t": "vacation",
+              "start": 111.42,
+              "end": 112.08
+            },
+            {
+              "t": "plans",
+              "start": 112.08,
+              "end": 112.4
+            }
+          ],
+          "translation": "Porque voy a hacer planes de viaje y vacaciones"
+        },
+        {
+          "id": "l17",
+          "text": "I'm on point like my index is, so all you will ever get is",
+          "start": 112.4,
+          "end": 115.64,
+          "words": [
+            {
+              "t": "I'm",
+              "start": 112.4,
+              "end": 112.61
+            },
+            {
+              "t": "on",
+              "start": 112.61,
+              "end": 112.82
+            },
+            {
+              "t": "point",
+              "start": 112.82,
+              "end": 112.96
+            },
+            {
+              "t": "like",
+              "start": 112.96,
+              "end": 113.2
+            },
+            {
+              "t": "my",
+              "start": 113.2,
+              "end": 113.48
+            },
+            {
+              "t": "index",
+              "start": 113.48,
+              "end": 113.96
+            },
+            {
+              "t": "is,",
+              "start": 113.96,
+              "end": 114.2
+            },
+            {
+              "t": "so",
+              "start": 114.2,
+              "end": 114.48
+            },
+            {
+              "t": "all",
+              "start": 114.48,
+              "end": 114.6
+            },
+            {
+              "t": "you",
+              "start": 114.6,
+              "end": 114.72
+            },
+            {
+              "t": "will",
+              "start": 114.72,
+              "end": 114.84
+            },
+            {
+              "t": "ever",
+              "start": 114.84,
+              "end": 115.02
+            },
+            {
+              "t": "get",
+              "start": 115.02,
+              "end": 115.36
+            },
+            {
+              "t": "is",
+              "start": 115.36,
+              "end": 115.64
+            }
+          ],
+          "translation": "Estoy en punto como mi índice, así que todo lo que vas a recibir es"
+        },
+        {
+          "id": "l18",
+          "text": "The motherfuckin' finger, prostate exam",
+          "start": 115.64,
+          "end": 118.12,
+          "words": [
+            {
+              "t": "The",
+              "start": 115.64,
+              "end": 115.99
+            },
+            {
+              "t": "motherfuckin'",
+              "start": 115.99,
+              "end": 116.34
+            },
+            {
+              "t": "finger,",
+              "start": 116.34,
+              "end": 117.0
+            },
+            {
+              "t": "prostate",
+              "start": 117.38,
+              "end": 117.6
+            },
+            {
+              "t": "exam",
+              "start": 117.6,
+              "end": 118.12
+            }
+          ],
+          "translation": "El maldito dedo, un examen de próstata"
+        },
+        {
+          "id": "l19",
+          "text": "How can I have all these fans and perspire?",
+          "start": 118.12,
+          "end": 120.1,
+          "words": [
+            {
+              "t": "How",
+              "start": 118.12,
+              "end": 118.52
+            },
+            {
+              "t": "can",
+              "start": 118.52,
+              "end": 118.7
+            },
+            {
+              "t": "I",
+              "start": 118.7,
+              "end": 118.82
+            },
+            {
+              "t": "have",
+              "start": 118.82,
+              "end": 118.96
+            },
+            {
+              "t": "all",
+              "start": 118.96,
+              "end": 119.14
+            },
+            {
+              "t": "these",
+              "start": 119.14,
+              "end": 119.32
+            },
+            {
+              "t": "fans",
+              "start": 119.32,
+              "end": 119.54
+            },
+            {
+              "t": "and",
+              "start": 119.54,
+              "end": 119.82
+            },
+            {
+              "t": "perspire?",
+              "start": 119.82,
+              "end": 120.1
+            }
+          ],
+          "translation": "¿Cómo puedo tener a todos estos fans y sudar?"
+        },
+        {
+          "id": "l20",
+          "text": "Like a liar's pants, I'm on fire",
+          "start": 120.1,
+          "end": 121.54,
+          "words": [
+            {
+              "t": "Like",
+              "start": 120.1,
+              "end": 120.3
+            },
+            {
+              "t": "a",
+              "start": 120.3,
+              "end": 120.48
+            },
+            {
+              "t": "liar's",
+              "start": 120.48,
+              "end": 120.82
+            },
+            {
+              "t": "pants,",
+              "start": 120.82,
+              "end": 120.98
+            },
+            {
+              "t": "I'm",
+              "start": 120.98,
+              "end": 121.2
+            },
+            {
+              "t": "on",
+              "start": 121.2,
+              "end": 121.34
+            },
+            {
+              "t": "fire",
+              "start": 121.34,
+              "end": 121.54
+            }
+          ],
+          "translation": "Como los pantalones de un mentiroso, estoy en llamas"
+        },
+        {
+          "id": "l21",
+          "text": "And I got no plans to retire and I'm still the man you admire",
+          "start": 121.54,
+          "end": 124.46,
+          "words": [
+            {
+              "t": "And",
+              "start": 121.54,
+              "end": 121.74
+            },
+            {
+              "t": "I",
+              "start": 121.74,
+              "end": 121.86
+            },
+            {
+              "t": "got",
+              "start": 121.86,
+              "end": 122.04
+            },
+            {
+              "t": "no",
+              "start": 122.04,
+              "end": 122.26
+            },
+            {
+              "t": "plans",
+              "start": 122.26,
+              "end": 122.42
+            },
+            {
+              "t": "to",
+              "start": 122.42,
+              "end": 122.66
+            },
+            {
+              "t": "retire",
+              "start": 122.66,
+              "end": 122.98
+            },
+            {
+              "t": "and",
+              "start": 122.98,
+              "end": 123.14
+            },
+            {
+              "t": "I'm",
+              "start": 123.14,
+              "end": 123.28
+            },
+            {
+              "t": "still",
+              "start": 123.28,
+              "end": 123.46
+            },
+            {
+              "t": "the",
+              "start": 123.46,
+              "end": 123.72
+            },
+            {
+              "t": "man",
+              "start": 123.72,
+              "end": 123.86
+            },
+            {
+              "t": "you",
+              "start": 123.86,
+              "end": 124.1
+            },
+            {
+              "t": "admire",
+              "start": 124.1,
+              "end": 124.46
+            }
+          ],
+          "translation": "Y no tengo planes de jubilarme y sigo siendo el hombre que admiras"
+        },
+        {
+          "id": "l22",
+          "text": "These chicks are spazzin' out, I only get more handsome and flyer",
+          "start": 124.46,
+          "end": 127.4,
+          "words": [
+            {
+              "t": "These",
+              "start": 124.46,
+              "end": 124.7
+            },
+            {
+              "t": "chicks",
+              "start": 124.7,
+              "end": 124.92
+            },
+            {
+              "t": "are",
+              "start": 124.92,
+              "end": 125.16
+            },
+            {
+              "t": "spazzin'",
+              "start": 125.16,
+              "end": 125.48
+            },
+            {
+              "t": "out,",
+              "start": 125.48,
+              "end": 125.58
+            },
+            {
+              "t": "I",
+              "start": 125.58,
+              "end": 125.8
+            },
+            {
+              "t": "only",
+              "start": 125.8,
+              "end": 126.06
+            },
+            {
+              "t": "get",
+              "start": 126.06,
+              "end": 126.34
+            },
+            {
+              "t": "more",
+              "start": 126.34,
+              "end": 126.52
+            },
+            {
+              "t": "handsome",
+              "start": 126.52,
+              "end": 126.84
+            },
+            {
+              "t": "and",
+              "start": 126.84,
+              "end": 127.16
+            },
+            {
+              "t": "flyer",
+              "start": 127.16,
+              "end": 127.4
+            }
+          ],
+          "translation": "Estas chicas se descontrolan, cada vez estoy más guapo y más volado"
+        },
+        {
+          "id": "l23",
+          "text": "I got 'em passin' out like what you do when you hand someone flyers",
+          "start": 127.4,
+          "end": 130.72,
+          "words": [
+            {
+              "t": "I",
+              "start": 127.4,
+              "end": 127.6
+            },
+            {
+              "t": "got",
+              "start": 127.6,
+              "end": 127.8
+            },
+            {
+              "t": "'em",
+              "start": 127.8,
+              "end": 127.94
+            },
+            {
+              "t": "passin'",
+              "start": 127.94,
+              "end": 128.38
+            },
+            {
+              "t": "out",
+              "start": 128.4,
+              "end": 128.5
+            },
+            {
+              "t": "like",
+              "start": 128.5,
+              "end": 128.68
+            },
+            {
+              "t": "what",
+              "start": 128.68,
+              "end": 128.88
+            },
+            {
+              "t": "you",
+              "start": 128.88,
+              "end": 129.06
+            },
+            {
+              "t": "do",
+              "start": 129.06,
+              "end": 129.22
+            },
+            {
+              "t": "when",
+              "start": 129.22,
+              "end": 129.32
+            },
+            {
+              "t": "you",
+              "start": 129.32,
+              "end": 129.67
+            },
+            {
+              "t": "hand",
+              "start": 129.67,
+              "end": 130.02
+            },
+            {
+              "t": "someone",
+              "start": 130.02,
+              "end": 130.37
+            },
+            {
+              "t": "flyers",
+              "start": 130.37,
+              "end": 130.72
+            }
+          ],
+          "translation": "Las hago desmayarse, como cuando repartes folletos"
+        }
+      ]
+    }
+  ]
+}
